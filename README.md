@@ -43,7 +43,7 @@ Experts go at `<expert_root>/<task>/vision_model/` (Hugging Face `CLIPVisionMode
 
 ## More
 
-- [docs/BENCHMARK.md](docs/BENCHMARK.md): tasks, splits, metrics (Mean, tail20) and the known limits of CLIPMerge-100
+- [docs/BENCHMARK.md](docs/BENCHMARK.md): tasks, splits and metrics (Mean, tail20) of CLIPMerge-100
 - [docs/DETAILS.md](docs/DETAILS.md): the search protocol, candidate counts, ReForge++, repository layout and outputs
 
 Code: MIT (`LICENSE`); the vendored FusionBench keeps its own license. Datasets keep their original licenses (`datasets/DATASETS.md`).

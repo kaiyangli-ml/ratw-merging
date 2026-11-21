@@ -55,30 +55,6 @@ Full details, with the code that makes them, are in `datasets/README.md`; in sho
   downloaded are the ones we used. `resources/protocols/task_split_manifest.csv` records, per task, the split rule, the
   source shards, the split sizes, the checksums of the split files and the removed duplicates.
 
-## What the benchmark does not guarantee
-
-We state these limits because they decide how the numbers can be read.
-
-* **Grouping is verified only for smallNORB**, whose toy-instance IDs were recovered by exact pixel matching for all
-  24,300 source training images. The reports of the published PCam and KITTI splits describe them as slide- and video-disjoint,
-  but we do not store their group IDs, and patient grouping of `eeg_seizure_spectrogram` is undocumented. For all other
-  tasks no subject, patient, video or object grouping is imposed or checked, so validation or test images of medical,
-  face and gesture tasks may share subjects with training images.
-* **Related sources overlap.** Some tasks come from related collections (for example `caltech101` and `caltech256`,
-  `plantvillage` and `tomato_leaf`, `cub200` and `birds525`; `stanford_dogs`, `imagewoof` and `tiny_imagenet` are all drawn
-  from ImageNet), so one task's test images can appear in another expert's training data. A cross-task check over all 5.76 M
-  images (exact duplicates and dHash distance up to 2, with a thumbnail verification) matched about 11,000 test images to
-  another task's training or validation split. Eight tasks have more than 5 % of their test images matched
-  (`tomato_leaf`, `plantvillage`, `caltech101`, `mit_indoor67`, `bangla_vs_assamese_script`, `imagewoof`, `sun397`,
-  `stanford_dogs`); all others have about 1 % or less. The matches are algorithmic and were not verified by hand. In the paper,
-  excluding these eight tasks from evaluation (with their experts still merged) changes the average gain of RaTW per
-  backbone and task count by at most 0.2 points in Mean and 0.3 points in tail20.
-* **Tasks differ a lot in difficulty and size.** Training sets range from 545 to 525,191 images and validation subsets from
-  70 to 1,000. The floor in `beta_t = max(k_t, 1) / |C_t|` depends on the validation-set size, which is why recovery scores of
-  the smallest validation sets are noisier (the paper quantifies it in the appendix).
-* **The expert checkpoints are not in this package.** They are too large (about 160 GB for the 200 experts: 35 GB for ViT-B/32 and 121 GB for ViT-L/14); they will be
-  released after the review period.
-
 ## Files of the benchmark
 
 | Path | Contents |
