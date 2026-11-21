@@ -1,0 +1,10 @@
+{
+ "task": "person_presence",
+ "hub_repo": "Harvard-Edge/Wake-Vision",
+ "revision": "bfa4325b0f695248c5c360ed6f83b0c9a133f093",
+ "hub_split": "validation",
+ "rows": 18582,
+ "skipped_unreadable": [],
+ "seconds": 251,
+ "added": "2026-09-30 fetch_official_val.py (v3 copy)"
+}

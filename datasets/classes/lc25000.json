@@ -1,0 +1,13 @@
+{
+ "classnames": [
+  "colon benign",
+  "lung benign",
+  "colon adenocarcinomas",
+  "lung adenocarcinomas",
+  "lung squamous carcinomas"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

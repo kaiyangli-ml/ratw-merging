@@ -1,0 +1,16 @@
+{
+ "task": "fruits360",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 60926,
+  "sha256": "0068f0b2ef9a6a27c093846fa9fd19a8621047d1315be4062ec48ca65fac949a"
+ },
+ "val": {
+  "n": 6764,
+  "sha256": "4e23fe72bd001333e5b82b18ba5a5400b4d075efec74b169c459fa67e74c3866"
+ },
+ "test": {
+  "n": 22688,
+  "sha256": "1ef221ff455bc950a670e52814145d83dad08f675467a09627545919fdcd6a29"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "classnames": [
+  "COVID19",
+  "NORMAL",
+  "PNEUMONIA"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

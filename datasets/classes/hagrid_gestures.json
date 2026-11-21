@@ -1,0 +1,32 @@
+{
+ "classnames": [
+  "call me hand gesture",
+  "thumbs down gesture",
+  "fist",
+  "four fingers gesture",
+  "grabbing hand gesture",
+  "grip hand gesture",
+  "thumbs up gesture",
+  "middle finger gesture",
+  "finger on lips mute gesture",
+  "hand with no gesture",
+  "ok hand sign",
+  "one finger up gesture",
+  "open palm",
+  "peace sign",
+  "inverted peace sign",
+  "pointing finger",
+  "rock on hand sign",
+  "stop hand gesture",
+  "inverted stop hand gesture",
+  "three fingers gesture",
+  "three fingers gesture, second variant",
+  "three fingers gesture, third variant",
+  "two fingers up gesture",
+  "inverted two fingers up gesture"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data (HaGRID folder names, made readable; same sorted order)"
+}

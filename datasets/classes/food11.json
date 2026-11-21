@@ -1,0 +1,19 @@
+{
+ "classnames": [
+  "caesar salad",
+  "caprese salad",
+  "french fries",
+  "grilled salmon",
+  "hamburger",
+  "lasagna",
+  "omelette",
+  "pancakes",
+  "pizza",
+  "spaghetti carbonara",
+  "tiramisu"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

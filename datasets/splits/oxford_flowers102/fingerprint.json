@@ -1,0 +1,16 @@
+{
+ "task": "oxford_flowers102",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 917,
+  "sha256": "487a66a294b4b293759ff8166bf841dc1d61c995c1043028ed0ac51658fb758a"
+ },
+ "val": {
+  "n": 102,
+  "sha256": "7116f2e138e472afa811a66ef9858b9d9317ef116705734efde65093eae15786"
+ },
+ "test": {
+  "n": 6149,
+  "sha256": "39921d53d4d414b3b905a8ae61e592577dce44dd7709e7930b0d9e3ba1f1c589"
+ }
+}

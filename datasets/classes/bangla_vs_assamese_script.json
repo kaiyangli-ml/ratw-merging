@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "assamese",
+  "bangla"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

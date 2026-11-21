@@ -1,0 +1,14 @@
+{
+ "classnames": [
+  "nearby apple/melon",
+  "far apple/melon",
+  "very far apple/melon",
+  "nearby lemon",
+  "far lemon",
+  "very far lemon"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

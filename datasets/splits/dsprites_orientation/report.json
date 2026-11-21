@@ -1,0 +1,78 @@
+{
+ "task": "dsprites_orientation",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet",
+   "train-00001.parquet",
+   "train-00002.parquet",
+   "train-00003.parquet",
+   "train-00004.parquet",
+   "train-00005.parquet",
+   "train-00006.parquet",
+   "train-00007.parquet",
+   "train-00008.parquet",
+   "train-00009.parquet",
+   "train-00010.parquet",
+   "train-00011.parquet",
+   "train-00012.parquet",
+   "train-00013.parquet",
+   "train-00014.parquet",
+   "train-00015.parquet",
+   "train-00016.parquet",
+   "train-00017.parquet",
+   "train-00018.parquet",
+   "train-00019.parquet",
+   "train-00020.parquet",
+   "train-00021.parquet",
+   "train-00022.parquet",
+   "train-00023.parquet",
+   "train-00024.parquet",
+   "train-00025.parquet",
+   "train-00026.parquet",
+   "train-00027.parquet",
+   "train-00028.parquet",
+   "train-00029.parquet"
+  ],
+  "test": [
+   "test-00000.parquet",
+   "test-00001.parquet",
+   "test-00002.parquet",
+   "test-00003.parquet"
+  ]
+ },
+ "counts": {
+  "train": 525191,
+  "val": 58628,
+  "test": 73728
+ },
+ "n_classes": 40,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 3112,
+  "train_in_val": 2536,
+  "val_in_test": 357
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 20000,
+   "near": 20000,
+   "fraction": 1.0
+  },
+  "val_vs_test": {
+   "checked": 20000,
+   "near": 20000,
+   "fraction": 1.0
+  },
+  "train_vs_val": {
+   "checked": 20000,
+   "near": 20000,
+   "fraction": 1.0
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "chest_xray_covid",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4622,
+  "sha256": "b91df057a4b7c54932b6cea907f8c389eb33062d36e1658486acd22ed94a9c6e"
+ },
+ "val": {
+  "n": 515,
+  "sha256": "a4d0616a149c286b4cfb1930f730c5e3611929497cdf2536b720767ba5a3371d"
+ },
+ "test": {
+  "n": 1288,
+  "sha256": "85e41fe8f989cce59096aedd8e64d281116336edca309e7aaf3eddf87f7822c0"
+ }
+}

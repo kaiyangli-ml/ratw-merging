@@ -1,0 +1,16 @@
+{
+ "task": "music_genre_spectrogram",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 1522,
+  "sha256": "f5db44d450bfbdcc13ce520eeafa39e1253ffac79576f7f9644c27ef90837938"
+ },
+ "val": {
+  "n": 168,
+  "sha256": "dea0ec842a18117aec397a8b412ccc273302dbb05cc37891c2ab7c109df97d36"
+ },
+ "test": {
+  "n": 189,
+  "sha256": "a56ce122ad3cec3fa167d57e346953945604903e9bcdfe21a089e4b2841b88fb"
+ }
+}

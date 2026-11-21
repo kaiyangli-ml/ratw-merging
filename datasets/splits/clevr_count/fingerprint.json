@@ -1,0 +1,16 @@
+{
+ "task": "clevr_count",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 56700,
+  "sha256": "2de4328f9ea2c65bff02b346bd907be1b739fb9ed3340286d8a06286078f8555"
+ },
+ "val": {
+  "n": 6300,
+  "sha256": "911478626aaf21e9a08dc82fbc1c254d18cf51cb60a3b50afc1d9afa0172a56c"
+ },
+ "test": {
+  "n": 15000,
+  "sha256": "813e786264bca628d36b11fa3984af03c88e1548166c2c014249aa6bc38846f4"
+ }
+}

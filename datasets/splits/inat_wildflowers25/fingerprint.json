@@ -1,0 +1,16 @@
+{
+ "task": "inat_wildflowers25",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 7199,
+  "sha256": "4ba32ff67fdaf63da5bb624108c33cf67dfae2496d9def73d2e0f4ce4fea0232"
+ },
+ "val": {
+  "n": 800,
+  "sha256": "3c9d2c94019eb598aecbc5941a6b6f8c6f9db2b54eea154bbf057ffaaf56cc35"
+ },
+ "test": {
+  "n": 1000,
+  "sha256": "9765642ee9fc34afe5a0ed893bc78841b15325dc23d151a74d29510e83490a01"
+ }
+}

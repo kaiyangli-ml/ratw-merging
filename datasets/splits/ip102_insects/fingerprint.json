@@ -1,0 +1,16 @@
+{
+ "task": "ip102_insects",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 40589,
+  "sha256": "2b6c89c55c90eac99f990de6100a727e7fcd0423e5c88f2bcdf27ac08fb6c272"
+ },
+ "val": {
+  "n": 4504,
+  "sha256": "c34b5a89583f9447da90c8066606dfae9ab278d5854bf88cabd445f4e35ed7a5"
+ },
+ "test": {
+  "n": 22619,
+  "sha256": "130f85b9e853c0724a00181288c0b58e6547f10c6057264b7629aea36eef1b1e"
+ }
+}

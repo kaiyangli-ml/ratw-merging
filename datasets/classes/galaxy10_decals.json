@@ -1,0 +1,18 @@
+{
+ "classnames": [
+  "disturbed galaxy",
+  "merging galaxy",
+  "round smooth galaxy",
+  "in-between round smooth galaxy",
+  "cigar shaped smooth galaxy",
+  "barred spiral galaxy",
+  "unbarred tight spiral galaxy",
+  "unbarred loose spiral galaxy",
+  "edge-on galaxy without bulge",
+  "edge-on galaxy with bulge"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "Galaxy10 DECaLS documentation"
+}

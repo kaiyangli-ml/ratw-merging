@@ -1,0 +1,19 @@
+{
+ "classnames": [
+  "airplane",
+  "bird",
+  "car",
+  "cat",
+  "deer",
+  "dog",
+  "horse",
+  "monkey",
+  "ship",
+  "truck"
+ ],
+ "templates": [
+  "a photo of a {}.",
+  "a photo of the {}."
+ ],
+ "source": "fusion_bench.tasks.clip_classification (stl10)"
+}

@@ -1,0 +1,12 @@
+{
+ "classnames": [
+  "notumor",
+  "glioma",
+  "meningioma",
+  "pituitary"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

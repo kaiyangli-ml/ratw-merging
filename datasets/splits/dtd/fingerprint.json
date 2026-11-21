@@ -1,0 +1,16 @@
+{
+ "task": "dtd",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3375,
+  "sha256": "04f57bfd50e7812d303675e859145ffe4d34b794d81c08fd1de1139991d83f46"
+ },
+ "val": {
+  "n": 376,
+  "sha256": "b6e1a6dbbb3734929aea5382d0051a223c22f7df076f51aa20d847f5bb74f518"
+ },
+ "test": {
+  "n": 1880,
+  "sha256": "cec7c0ce1c6487ec8117ba429682bdc17cd2bab80e695b275535cf05eea3e424"
+ }
+}

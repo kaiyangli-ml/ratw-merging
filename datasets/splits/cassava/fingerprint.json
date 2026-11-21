@@ -1,0 +1,16 @@
+{
+ "task": "cassava",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 5076,
+  "sha256": "a4fdca3d89c83385813bb7ef3701af454a7d8f38d44c591214231f9ff22ebdb6"
+ },
+ "val": {
+  "n": 564,
+  "sha256": "c47fa6a3fa5b2a065eee4ad0fc694d88d5256d82c13212f3a4fdea706650a865"
+ },
+ "test": {
+  "n": 1885,
+  "sha256": "04d4e3d25c2fb867653f2971f10a8f5ff6b44021405fd2f19a54ee8ca4b0e70d"
+ }
+}

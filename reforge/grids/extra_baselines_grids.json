@@ -1,0 +1,74 @@
+{
+ "_about": "Pre-registered coarse val grids for the four extra baselines (written 2026-09-30, before any grid point was run; no adaptive refinement). Selection = mean val accuracy over the set's tasks on <=1000 val images per task (taskpool <TASKPOOL>_<n>_valsub), best point -> one test evaluation (fb/sweep.py --finalize). Scale grids of the sum-type methods extend below the authors' range because our own val-tuned Task Arithmetic picks 0.07 / 0.03 / 0.02 at 20 / 50 / 100 tasks (runs_clean/<n>/tuned_task_arithmetic).",
+ "tsv_m": {
+  "method_config": "fusion_bench_config/method/task_singular_vector/TaskSingularVectorMerging.yaml (FusionBench, unmodified class fusion_bench.method.TaskSingularVectorMerging)",
+  "variant": "data-free merge (no data at all); 'default' = alpha 1.0 (paper Sec. 6.3: no scaling needed), 'tuned' = alpha selected on val",
+  "grid": {"alpha": [0.1, 0.2, 0.3, 0.5, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.4, 1.6, 2.0, 2.5, 3.0]},
+  "default": {"alpha": 1.0},
+  "sources": {
+   "alpha": "paper App. B.2: alpha tuned over {0.0, 0.1, ..., 3.0} on val; official code (AntoAndGar/task_singular_vectors src/eval/eval.py) linspace(0, 3, 31)[1:]; default 1.0 (paper Sec. 6.3 / Fig. 7, FusionBench yaml alpha: 1). Ours: 15 points spanning 0.1..3.0, dense around 1.0; 0.0 (= pretrained model) is reported separately as 'pretrained'."
+  }
+ },
+ "consensus_ta": {
+  "method_config": "configs/method/consensus_ta.yaml (bl_methods.ConsensusMerging, base=ta)",
+  "variant": "data-assisted through val only: the per-task TALL-mask lambda_t is chosen on each task's val subset (paper App. A.2), then the grid below on mean val accuracy",
+  "tall_lambda_per_task": [0.2, 0.3, 0.4, 0.5, 0.6],
+  "grid": {"prun_thre_k": [1, 2, 3, 5, 10], "scaling_factor": [0.01, 0.02, 0.03, 0.05, 0.07, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]},
+  "default": null,
+  "sources": {
+   "tall_lambda_per_task": "paper App. A.2 / official construct_tall_mask: {0.2, 0.3, 0.4, 0.5, 0.6}, best per task on that task's val accuracy",
+   "prun_thre_k": "paper Sec. 5 / official consensus.yaml default k = 2 for Consensus TA (k = 1 best for Consensus TIES, App. D.1); Fig. 6 / Fig. 7 sweep k from 1 to beyond T. Ours: {1, 2, 3, 5, 10}",
+   "scaling_factor": "paper App. A.2 / official eval.py: alpha over {0.0, 0.1, ..., 1.0} on val. Ours: all of 0.1..1.0 plus 0.01-0.07, 0.15 (our TA-scale grid, needed at 20-100 tasks)",
+   "fixed": "multi-task vector = plain TA sum (official method.k = 100, no top-k)"
+  }
+ },
+ "consensus_ties": {
+  "method_config": "configs/method/consensus_ties.yaml (bl_methods.ConsensusMerging, base=ties)",
+  "variant": "as consensus_ta, multi-task vector = TIES",
+  "tall_lambda_per_task": [0.2, 0.3, 0.4, 0.5, 0.6],
+  "grid": {"prun_thre_k": [1, 2, 3, 5, 10], "scaling_factor": [0.01, 0.02, 0.03, 0.05, 0.07, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]},
+  "default": null,
+  "sources": {
+   "prun_thre_k": "as consensus_ta (k = 1 is the paper's best for TIES, k = 2 its general default)",
+   "scaling_factor": "as consensus_ta",
+   "fixed": "TIES as in the official consensus / tall_mask code: ties_merging(reset_thresh=20, merge_func='dis-sum'), i.e. top-20% magnitudes per task, majority sign, disjoint sum"
+  }
+ },
+ "breadcrumbs": {
+  "method_config": "configs/method/breadcrumbs.yaml (bl_methods.BreadcrumbsMerging)",
+  "variant": "data-free merge, hyper-parameters selected on val (the paper tunes alpha/beta/gamma on val too)",
+  "grid": {"top_k_keep": [0.05, 0.1, 0.2], "top_k_remove": [0.001, 0.003, 0.01], "scaling_factor": [0.01, 0.02, 0.03, 0.05, 0.07, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1.0]},
+  "default": null,
+  "sources": {
+   "top_k_keep": "official find_best_hyperparam.py middle_keep: beta (fraction kept) ~ U(0.05, 0.20), start 0.15; paper ViT-B/32 setting beta = 90% masked from the bottom -> keep 0.10 (Sec. 4.2 / 4.5). Ours: {0.05, 0.10, 0.20}",
+   "top_k_remove": "official search: gamma (fraction of top outliers removed) ~ U(0.001, 0.01), start 0.006; paper ViT-B/32 gamma = 99% -> remove 0.01. Ours: {0.001, 0.003, 0.01} (log-spaced over the official range)",
+   "scaling_factor": "official search: alpha ~ U(0.01, 1), start 0.2. Ours: our 13-point TA grid 0.01..1.0 (identical span)",
+   "no_default": "the paper gives beta/gamma for ViT-B/32 but no alpha, so there is no val-free default run"
+  }
+ },
+ "lot": {
+  "method_config": "configs/method/lot.yaml (bl_methods.LOTMerging)",
+  "variant": "data-assisted: 64 unlabeled TRAIN images per task (indices recorded in exemplars.json); 'default' = lambda 1.2 with no val, 'tuned' = lambda selected on val",
+  "grid": {"scaling_factor": [0.5, 0.7, 0.9, 1.0, 1.1, 1.2, 1.3, 1.5, 1.7, 2.0]},
+  "fixed": {"num_exemplars": 64, "exemplar_seed": 0},
+  "default": {"scaling_factor": 1.2},
+  "sources": {
+   "scaling_factor": "paper Sec. 6.3 / Fig. 3(b): lambda over 1.0..2.0 (step 0.1), default 1.2 for ViT-B/32 (official main_lot.py scaling_coef_ = 1.2). Ours: 1.0, 1.1, 1.2, 1.3, 1.5, 1.7, 2.0 plus 0.5, 0.7, 0.9 below the authors' range",
+   "num_exemplars": "paper Sec. 6.3: 'we empirically recommend using 64 samples per task'; official main_lot.py exp_size = 64"
+  }
+ },
+ "ace_merging": {
+  "method_config": "configs/method/ace_merging.yaml (bl_methods.ACEMerging; official code unravel-xu/ACE-Merging @89bfa62, cloned read-only to reference/ace_merging)",
+  "variant": "data-free merge (no data at all); 'default' = the paper's ViT setting (eps 1e-5, tau 0.3, k_frac 0.3, scaling 1.0) with no val, 'tuned' = (eps, k_frac, scaling_factor) selected on val; tau fixed at 0.3",
+  "grid": {"eps": [1e-07, 1e-06, 1e-05, 0.0001, 0.001, 0.01], "k_frac": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6], "scaling_factor": [0.5, 0.75, 1.0, 1.25, 1.5, 2.0]},
+  "fixed": {"tau": 0.3},
+  "default": {"eps": 1e-05, "k_frac": 0.3, "scaling_factor": 1.0},
+  "sources": {
+   "eps": "paper Sec. 5.1: eps = 1e-5 for 'all other models' (= every ViT), 4e-2 GPT-2, 2e-4 RoBERTa-Base; official strategy.py signature ace_merging(eps=1e-2, k_frac=0.3) is what main.py runs (README GPT-2 section also says eps=1e-2); README RoBERTa snippet eps = 1e-5 (2e-4 commented). Ours: decade log grid 1e-7 .. 1e-3 around the ViT default plus the code default 1e-2 (on B/32, eps*d_in = 7.7e-3 at eps 1e-5 against per-task tr(Sigma_t) ~ 0.02-0.2 in the un-normalised branch, so 1e-3 / 1e-2 are already close to plain averaging and 1e-7 to the unregularised closed form)",
+   "k_frac": "paper Sec. 5.1 / App. B.1: k_frac = 0.3 fixed default; Table 5 sensitivity k_frac in {0.1, ..., 0.5}; official code default 0.3. Ours: {0.1, ..., 0.6} (user-specified). k = int(k_frac * min(d_out, d_in)); only used on layers with gamma > tau",
+   "scaling_factor": "official control/config.py merge.scaling_coefficient = 1.0 for 'ace' (theta = theta_0 + scaling_coefficient * merged, utils/common.py apply_to_model); the paper reports 1.0 only and searches no scale. Ours: {0.5, 0.75, 1.0, 1.25, 1.5, 2.0} around the code value",
+   "tau": "paper Sec. 5.1 / App. B.1: tau = 0.3 fixed, 'not tuned per setting' (Table 5 sensitivity 0.1-0.5); official code hard-codes flag = gamma > 0.3. Not searched",
+   "branch_note": "measured before any grid point (tests/results/ace_cov_vs_G.json, clean v1 ckpts): gamma > 0.3 on 1 / 49 closed-form layers at n = 20 (L11 mlp.fc1, 0.303) and n = 100 (L11 mlp.fc1, 0.316), 0 / 49 at n = 50; elsewhere ACE runs its homogeneous branch (no trace normalisation, no spectral refinement), so k_frac changes only that layer at n = 20 / 100 and nothing at n = 50. Points whose merged weights are bitwise identical are evaluated once and the result is reused (sweep_bl.py, ace_merging only; logged in dedup.json)"
+  }
+ }
+}

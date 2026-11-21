@@ -1,0 +1,16 @@
+{
+ "task": "uc_merced",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 1505,
+  "sha256": "3df99ce01e4dc1faf4990dccfc3dca378a2c090ae28292709e6515a0cdc50160"
+ },
+ "val": {
+  "n": 166,
+  "sha256": "24742edd308ced52db9b9e3e2c120ae02b45f432d554b40008e4aff757c52877"
+ },
+ "test": {
+  "n": 429,
+  "sha256": "8015e7654dafbf420fe23f0f026137eef747709f8344c09b8e085d8544a751be"
+ }
+}

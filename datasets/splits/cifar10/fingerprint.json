@@ -1,0 +1,16 @@
+{
+ "task": "cifar10",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 45000,
+  "sha256": "a9c2d7b47eb7c5fed5150527d61cb473fd55ba7e734874c52bc924b881eb88f0"
+ },
+ "val": {
+  "n": 5000,
+  "sha256": "417b311ba3c39d6f8f259b37a2378414fd74acd93310928ace6b9812a0dd02b9"
+ },
+ "test": {
+  "n": 10000,
+  "sha256": "369a1daf74b8c4415db6bf4dbdc807b23de76e65bec921836ca093544044aa0c"
+ }
+}

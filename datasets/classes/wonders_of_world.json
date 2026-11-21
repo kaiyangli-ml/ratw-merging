@@ -1,0 +1,20 @@
+{
+ "classnames": [
+  "burj khalifa",
+  "chichen itza",
+  "christ the reedemer",
+  "eiffel tower",
+  "great wall of china",
+  "machu pichu",
+  "pyramids of giza",
+  "roman colosseum",
+  "statue of liberty",
+  "stonehenge",
+  "taj mahal",
+  "venezuela angel falls"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

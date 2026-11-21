@@ -1,0 +1,14 @@
+{
+ "classnames": [
+  "very nearby",
+  "nearby",
+  "near",
+  "moderately distant",
+  "distant",
+  "very distant"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "clip-benchmark classnames.txt, empty 4th name filled"
+}

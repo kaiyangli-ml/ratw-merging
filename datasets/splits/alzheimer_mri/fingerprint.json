@@ -1,0 +1,16 @@
+{
+ "task": "alzheimer_mri",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4608,
+  "sha256": "8bfda28ce96bd04dae52278f1ad3c2f981fbb7d31993a31edb7224d83dbe53d3"
+ },
+ "val": {
+  "n": 512,
+  "sha256": "ded0545adab19dd961d745866742977098d3939da9a3e1b7fb65882d8f3a1cb3"
+ },
+ "test": {
+  "n": 1280,
+  "sha256": "43d26fa480ffde396755aabf11026a04d010797d4f2f288ad1517caedb513cf0"
+ }
+}

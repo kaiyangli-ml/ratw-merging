@@ -1,0 +1,16 @@
+{
+ "task": "resisc45",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 17008,
+  "sha256": "a0c1e11c4d2be5f7004654fa4c225a18a4ca58ed72d39e4b58d20c5f33e3953b"
+ },
+ "val": {
+  "n": 1890,
+  "sha256": "058946355b42402f62ab79ddb252a96eaf8380e5a93bf81356663302d844a806"
+ },
+ "test": {
+  "n": 6300,
+  "sha256": "732f6add89404dac7df8a353e10a61651cc4cb76bdab35abdbf834312fe1c4ca"
+ }
+}

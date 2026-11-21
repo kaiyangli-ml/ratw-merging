@@ -1,0 +1,16 @@
+{
+ "task": "wikiart_style",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 58420,
+  "sha256": "b331ffdda79239c257ceaa43a99d49b722c865411aa7031ca8d58dad0b15910b"
+ },
+ "val": {
+  "n": 6500,
+  "sha256": "4879dae5840d4810f8f61478e4b3055fe94fb5418975a0031e6c4cca45cf8702"
+ },
+ "test": {
+  "n": 16197,
+  "sha256": "9c74a6bda1489f4423a364aa477326431aadc0b2f5af19e8061caa017f34ae5a"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "butterflies100",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3995,
+  "sha256": "421232430dedbed333bf675b3ff6187279913b4f6df2cfc5bba9e027e5d151c7"
+ },
+ "val": {
+  "n": 446,
+  "sha256": "0d825ad9abb70506c7ec8cc619e443811f1490fd2e42e29c438006a55a4323df"
+ },
+ "test": {
+  "n": 170,
+  "sha256": "d3dd3a54e6904dbd78f5c99b1bf6e2b72837ae2b405a6f451c4b9959d6f88311"
+ }
+}

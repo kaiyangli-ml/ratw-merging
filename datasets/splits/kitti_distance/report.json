@@ -1,0 +1,56 @@
+{
+ "task": "kitti_distance",
+ "val_source": "published validation split of TFDS kitti 3.3.0 (whole videos held out; via dpdl-benchmark/kitti, VTAB closest_vehicle_distance labels)",
+ "val_rows_from": "val",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "val": [
+   "val-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 5712,
+  "val": 423,
+  "test": 711
+ },
+ "n_classes": 4,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "val_replaced_2026_09_30": {
+  "previous_val_source": "stratified 10% of train (seed 0)",
+  "previous_val_count": 635,
+  "new_val_dropped_exact_dup_of_train_or_test": 0,
+  "new_val_dropped_unlabeled": 0,
+  "train_and_test_unchanged": true
+ },
+ "near_duplicates_kept (dHash<=2, sampled) [for the previous random val]": {
+  "train_vs_test": {
+   "checked": 5712,
+   "near": 317,
+   "fraction": 0.0555
+  },
+  "val_vs_test": {
+   "checked": 635,
+   "near": 38,
+   "fraction": 0.0598
+  },
+  "train_vs_val": {
+   "checked": 5712,
+   "near": 700,
+   "fraction": 0.1225
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "classnames": [
+  "Bacterial Blight",
+  "Curl Virus",
+  "Healthy Leaf",
+  "Herbicide Growth Damage",
+  "Leaf Hopper Jassids",
+  "Leaf Redding",
+  "Leaf Variegation"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

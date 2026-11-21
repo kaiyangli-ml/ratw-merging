@@ -1,0 +1,33 @@
+{
+ "classnames": [
+  "blazing star",
+  "blue flag iris",
+  "california poppy",
+  "canada goldenrod",
+  "cardinal flower",
+  "colorado columbine",
+  "common milkweed",
+  "common yarrow",
+  "dutchmans breeches",
+  "fireweed",
+  "indian blanket",
+  "indian paintbrush",
+  "jack in the pulpit",
+  "joe pye weed",
+  "marsh marigold",
+  "ox eye daisy",
+  "queen annes lace",
+  "spring beauty",
+  "trout lily",
+  "virginia bluebells",
+  "white trillium",
+  "wild bergamot",
+  "wild columbine",
+  "wild lupine",
+  "wild rose"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

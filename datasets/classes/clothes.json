@@ -1,0 +1,15 @@
+{
+ "classnames": [
+  "Hat",
+  "Longsleeve",
+  "Outwear",
+  "Pants",
+  "Shoes",
+  "Shorts",
+  "Shortsleeve"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

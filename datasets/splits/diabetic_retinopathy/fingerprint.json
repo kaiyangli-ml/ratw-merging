@@ -1,0 +1,16 @@
+{
+ "task": "diabetic_retinopathy",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 31614,
+  "sha256": "aee8dc475fcbe7116227409349069e18bab82761849b603179b3473f698e8742"
+ },
+ "val": {
+  "n": 3512,
+  "sha256": "1657ef785d681ffb3cd0aecd443efe8e35c9054882d4fe407c9ed13523db5fe9"
+ },
+ "test": {
+  "n": 42670,
+  "sha256": "0e73c7743d7b43c14be4ff31fcda4a246442671be2808bd15fd16c85f1795fc1"
+ }
+}

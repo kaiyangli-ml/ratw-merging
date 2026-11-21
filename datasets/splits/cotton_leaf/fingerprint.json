@@ -1,0 +1,16 @@
+{
+ "task": "cotton_leaf",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 1342,
+  "sha256": "9135582f230ad59f8c1a20023518dc8a77cffe5ece57e213a6d907392c88b0a8"
+ },
+ "val": {
+  "n": 150,
+  "sha256": "95ef2886a2cff256ac07c298efbbce4af9fe46380a0e56a0505611b0be78eeae"
+ },
+ "test": {
+  "n": 218,
+  "sha256": "c59d2589240c69e228924f2c9bdf99e0791be76ed9ee58802cb579ba1c5144fc"
+ }
+}

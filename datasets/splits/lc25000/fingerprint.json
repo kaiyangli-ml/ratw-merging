@@ -1,0 +1,16 @@
+{
+ "task": "lc25000",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 15375,
+  "sha256": "35d6ce135f4887a3064fd91995b2ea023ed5f32edcf8299e29495317fb820723"
+ },
+ "val": {
+  "n": 1730,
+  "sha256": "befab095808b007ea74c5769470dc40bc275a9a7b6f38937461207a4e3957f7d"
+ },
+ "test": {
+  "n": 3750,
+  "sha256": "a99d6271ce40c1c3de71771b7abb4c64b132199f8e943b460e72e3ebca6c96d6"
+ }
+}

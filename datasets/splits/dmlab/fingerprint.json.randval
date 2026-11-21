@@ -1,0 +1,16 @@
+{
+ "task": "dmlab",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 58994,
+  "sha256": "e5bb776e33b4aa50341a6ecc4d499ae344b31f8937738dc220362418027c3e3f"
+ },
+ "val": {
+  "n": 6556,
+  "sha256": "84d923d646d6b0aa68e9a76a46135d28c78f77bbc9e075a7292c7a7454e989ef"
+ },
+ "test": {
+  "n": 22735,
+  "sha256": "499ec1e30412153bcd4266d571fb552f54613ba51ce5a8feb9aad287bd830bb6"
+ }
+}

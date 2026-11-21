@@ -1,0 +1,7 @@
+# ACE-Merging (Xu et al., CVPR 2026, arXiv 2603.02945); official code unravel-xu/ACE-Merging @89bfa62.
+# Defaults = paper Sec. 5.1 for ViT: eps 1e-5, tau 0.3, k_frac 0.3; scaling_coefficient 1.0 (official config for "ace").
+_target_: bl_methods.ACEMerging
+eps: 1.0e-5
+k_frac: 0.3
+tau: 0.3
+scaling_factor: 1.0

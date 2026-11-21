@@ -1,0 +1,16 @@
+{
+ "task": "domainnet_painting",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 45374,
+  "sha256": "824319bcf186944dd68edea844cda2533c1dbd53e6857a19c63c5adf985d0cf9"
+ },
+ "val": {
+  "n": 5042,
+  "sha256": "c408cb0f2f8c8cb98b7195ce0665f178f69b28573a3c58caeb3388f0eb0a1ea2"
+ },
+ "test": {
+  "n": 21850,
+  "sha256": "4ac5a337e26240ed639f113448100efaa1883f88955adc41dd1cd270d6d296d7"
+ }
+}

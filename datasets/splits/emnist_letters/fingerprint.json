@@ -1,0 +1,16 @@
+{
+ "task": "emnist_letters",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 112317,
+  "sha256": "0c7d933dcba3d84fb3b6745e2e2c96d24ce4818950f705cfa48e0b2005bdcf79"
+ },
+ "val": {
+  "n": 12480,
+  "sha256": "bbd00cbb9c839cfe643804833a8ccb1845e2d0b20a1faacb117950ce43272919"
+ },
+ "test": {
+  "n": 20800,
+  "sha256": "02fbfc1dfd7d6438ab104e5d15c54a5b20a7441cc83ed00463e393a548b8e687"
+ }
+}

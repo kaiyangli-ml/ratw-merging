@@ -1,0 +1,16 @@
+{
+ "task": "wonders_of_world",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 2422,
+  "sha256": "189ff3fa942d45d11cebe60563e8b37e4e0acf5de66a4003c500aed45357c027"
+ },
+ "val": {
+  "n": 270,
+  "sha256": "bd4eee0d2d68533eef102bf1b48e5709943881afd2fe0cf7e62b78de7ed67601"
+ },
+ "test": {
+  "n": 381,
+  "sha256": "3b15c764d12e6499a6dd58108027ea00580a3b0445bfc533e7588c9f38da45b5"
+ }
+}

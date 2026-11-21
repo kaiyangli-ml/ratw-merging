@@ -1,0 +1,16 @@
+{
+ "task": "country211",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 28485,
+  "sha256": "4ec26633c672c7eba9c6c53e151049d5362d7552a63b17f1c4573151aa3d590d"
+ },
+ "val": {
+  "n": 3165,
+  "sha256": "d09f417480970168b806957108751629d99e18796449b9dc685d5a623dd840f2"
+ },
+ "test": {
+  "n": 21100,
+  "sha256": "aa49419ac3591ae0265e9996030d5b8ef54e3259bfdf9e2c7191cb2341bf2a8a"
+ }
+}

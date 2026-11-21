@@ -1,0 +1,16 @@
+{
+ "task": "bloodmnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 11951,
+  "sha256": "221e8be3c26a3e2828f5b520793b1474e4a014637f7e939d744c997a02e6670a"
+ },
+ "val": {
+  "n": 1711,
+  "sha256": "738d25547606c036eb4a1b1f722ad8bdb6261745670e87c0004022e7e73c801c"
+ },
+ "test": {
+  "n": 3421,
+  "sha256": "a122dea27c60c3f8927bf9517793bfcebcc7a3f2aa294aaafb71edaa4ef3b4c8"
+ }
+}

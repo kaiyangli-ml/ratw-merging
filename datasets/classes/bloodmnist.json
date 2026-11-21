@@ -1,0 +1,16 @@
+{
+ "classnames": [
+  "basophil",
+  "eosinophil",
+  "erythroblast",
+  "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+  "lymphocyte",
+  "monocyte",
+  "neutrophil",
+  "platelet"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "MedMNIST info.py"
+}

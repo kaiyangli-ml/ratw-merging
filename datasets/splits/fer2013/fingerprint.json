@@ -1,0 +1,16 @@
+{
+ "task": "fer2013",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 24999,
+  "sha256": "66a52936b30ce867723307ccd2b482867de531f272113739244fb021ee1f4165"
+ },
+ "val": {
+  "n": 2800,
+  "sha256": "6215e17045c241a2f4a3326620d5394b7fce33620e469a1f0ba5497e03954f81"
+ },
+ "test": {
+  "n": 7178,
+  "sha256": "4c5cd2f08f6daf0b09fd8363de40e43a4788ca733c8cd44d68afd7b9436805f1"
+ }
+}

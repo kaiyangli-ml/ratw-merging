@@ -1,0 +1,13 @@
+{
+ "classnames": [
+  "cassava bacterial blight",
+  "cassava brown streak disease",
+  "cassava green mottle",
+  "cassava mosaic disease",
+  "healthy cassava leaf"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "iCassava 2019 class codes"
+}

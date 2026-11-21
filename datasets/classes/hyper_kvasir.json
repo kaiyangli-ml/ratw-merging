@@ -1,0 +1,31 @@
+{
+ "classnames": [
+  "barrett's esophagus",
+  "short-segment barrett's esophagus",
+  "poor bowel preparation (BBPS 0-1)",
+  "good bowel preparation (BBPS 2-3)",
+  "cecum",
+  "dyed lifted polyp",
+  "dyed resection margin",
+  "esophagitis grade A",
+  "esophagitis grade B-D",
+  "hemorrhoids",
+  "ileum",
+  "impacted stool",
+  "polyp",
+  "pylorus",
+  "retroflex view of the rectum",
+  "retroflex view of the stomach",
+  "ulcerative colitis grade 0-1",
+  "ulcerative colitis grade 1",
+  "ulcerative colitis grade 1-2",
+  "ulcerative colitis grade 2",
+  "ulcerative colitis grade 2-3",
+  "ulcerative colitis grade 3",
+  "z-line"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data (HyperKvasir ClassLabel names, made readable; same order)"
+}

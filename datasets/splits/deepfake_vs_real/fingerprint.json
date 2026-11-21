@@ -1,0 +1,16 @@
+{
+ "task": "deepfake_vs_real",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 5694,
+  "sha256": "76d25824863ae574923a15b1a047c1a24507fdbefe5de79e874774a1d315e834"
+ },
+ "val": {
+  "n": 633,
+  "sha256": "78e92669d9677e5fa9d230341bcdbde3498c73e07cba163dc24a782315325d09"
+ },
+ "test": {
+  "n": 1117,
+  "sha256": "fa8b9dc277a61d07312942871ef5bad595e32e98ed45ee03931dfe47b809355e"
+ }
+}

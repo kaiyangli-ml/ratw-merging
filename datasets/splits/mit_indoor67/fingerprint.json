@@ -1,0 +1,16 @@
+{
+ "task": "mit_indoor67",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 11111,
+  "sha256": "90ae59a8883e540866103958f662f12826483a2ab5daa5b4d9d40d78ebe6ea1a"
+ },
+ "val": {
+  "n": 1236,
+  "sha256": "b53b22c8db166ad7c425248bf28b1c7280a58eb380c67834469b1751a33c14f7"
+ },
+ "test": {
+  "n": 3203,
+  "sha256": "a0e2f77c4aeb6460fd88a51a5c9acdd05dcdf20998591ac61b5fc9392a31a8a7"
+ }
+}

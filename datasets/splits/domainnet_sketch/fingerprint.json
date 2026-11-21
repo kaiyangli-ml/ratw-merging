@@ -1,0 +1,16 @@
+{
+ "task": "domainnet_sketch",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 43393,
+  "sha256": "4b54b542c058dd0fc0898dbce903de59fe4c2a24b0044e2dd1a671ac01c32422"
+ },
+ "val": {
+  "n": 4815,
+  "sha256": "984ccb283a7193cf630a7c6ebc550ed6c4932c69951c81fb4b98cb3b880f9775"
+ },
+ "test": {
+  "n": 20916,
+  "sha256": "52cd0fe6208a0c3bdc2d49db552164bf2663b9d5ba829bf81d86098b19705c03"
+ }
+}

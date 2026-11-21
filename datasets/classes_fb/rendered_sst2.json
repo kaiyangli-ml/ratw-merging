@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "negative",
+  "positive"
+ ],
+ "templates": [
+  "a {} review of a movie."
+ ],
+ "source": "fusion_bench.tasks.clip_classification (rendered-sst2)"
+}

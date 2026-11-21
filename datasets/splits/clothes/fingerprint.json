@@ -1,0 +1,16 @@
+{
+ "task": "clothes",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3497,
+  "sha256": "32e47acbd18edc8ca6e94010d3e524972a833bcac23e218045f525d628511e5c"
+ },
+ "val": {
+  "n": 390,
+  "sha256": "8879b10179c817d3c44b7eede27406550ac5045913c6e3027ca4a94abb944cf4"
+ },
+ "test": {
+  "n": 686,
+  "sha256": "ea0065065b5b130399dd9ef7345077dc35fa08bad18b1fc648fcb4dfc21639c0"
+ }
+}

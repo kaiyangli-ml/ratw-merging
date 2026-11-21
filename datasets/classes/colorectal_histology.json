@@ -1,0 +1,16 @@
+{
+ "classnames": [
+  "tumor epithelium",
+  "simple stroma",
+  "complex stroma",
+  "immune cells",
+  "debris",
+  "normal mucosal glands",
+  "adipose tissue",
+  "background"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "official (Kather et al. 2016 class names, TFDS colorectal_histology label order)"
+}

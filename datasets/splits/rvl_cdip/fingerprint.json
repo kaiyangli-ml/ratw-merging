@@ -1,0 +1,16 @@
+{
+ "task": "rvl_cdip",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 287266,
+  "sha256": "deceefe335d8b8fb169667a7254991221a1ccc4e7b9a726a9d3c4452975b0c18"
+ },
+ "val": {
+  "n": 31937,
+  "sha256": "0f1a6e2f465fe661c01c9ac4b14837f389b4424de38376e1b91176cda16b0359"
+ },
+ "test": {
+  "n": 39999,
+  "sha256": "b922a3494aa21da30ce7747cbb042d81fe3075a4e5cad1aa3f7eb04da30505da"
+ }
+}

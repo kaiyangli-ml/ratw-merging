@@ -1,0 +1,16 @@
+{
+ "task": "dsprites_orientation",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 525191,
+  "sha256": "4c0098142c47e85051e506271cd3848eed16d64864b749685d958fd524eff380"
+ },
+ "val": {
+  "n": 58628,
+  "sha256": "783cf0e981fd3dad800bcf75ab36a4690ab69c15275c7436c4a9181ff5f2e9a4"
+ },
+ "test": {
+  "n": 73728,
+  "sha256": "4ef1a0ef806c5f555e26c57e65bf6c58df7356079d59e2921859682946b592ea"
+ }
+}

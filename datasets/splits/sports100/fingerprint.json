@@ -1,0 +1,16 @@
+{
+ "task": "sports100",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 13492,
+  "sha256": "b6f5d61013413603c16d64ef36ccb7b3f3f4217742148e17438cfb7f2b627cc9"
+ },
+ "val": {
+  "n": 500,
+  "sha256": "f0bbcc113df76f081185e7ad959e7f2b2cb4844818e5fecd98592580f4249e83"
+ },
+ "test": {
+  "n": 500,
+  "sha256": "1cd135b28273869d68ae56f106b41dd59d2566deecde2c481a924e1ccf1e3d80"
+ }
+}

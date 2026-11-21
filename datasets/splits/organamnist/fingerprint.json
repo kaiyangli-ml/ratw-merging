@@ -1,0 +1,16 @@
+{
+ "task": "organamnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 34561,
+  "sha256": "918ddd49dc5f5a6a7d6d3773468f53cd7a5b3e2cb89d0e48518bde9c7c5564a7"
+ },
+ "val": {
+  "n": 6491,
+  "sha256": "3137ea556ccba3d16a547db27236e2d30d2c796db9bb2bd08e75e9f5e02ea444"
+ },
+ "test": {
+  "n": 17778,
+  "sha256": "e01d39ac40ac654bfd0894508f545f1b804a30e18dd3d94ad905c8d4ad15e7be"
+ }
+}

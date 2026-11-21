@@ -1,0 +1,16 @@
+{
+ "task": "dermnet",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 13353,
+  "sha256": "e83eb3c9a4b127d1d778934056e074a314e7c7fb2c1cc5ddc02dfdc0efd5e4c0"
+ },
+ "val": {
+  "n": 1499,
+  "sha256": "cc012bc997245b9729f107a69162c841b6c0d9468b593c4a1337792b3a8f0340"
+ },
+ "test": {
+  "n": 4002,
+  "sha256": "d38859d5fa5db04ea0ae6cebbd68b0fc69e134679ad53f51a12a4ce42de96f9b"
+ }
+}

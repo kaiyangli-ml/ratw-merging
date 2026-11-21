@@ -1,0 +1,16 @@
+{
+ "task": "cub200",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 5394,
+  "sha256": "b1f670be6d9c2b05bab80663434189cd048d779c7b9f318c03459680f5409222"
+ },
+ "val": {
+  "n": 600,
+  "sha256": "c592bd5b44ad601acf5e799444d92288122813bb8a840a1da08e6b678defe2de"
+ },
+ "test": {
+  "n": 5794,
+  "sha256": "eb6b27054a8e1302ce0eb9b67477a5405febb63a9bd7bc68d6746fb00c6d66ef"
+ }
+}

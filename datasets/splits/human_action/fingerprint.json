@@ -1,0 +1,16 @@
+{
+ "task": "human_action",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 8957,
+  "sha256": "9a878b29ffb065455171bf9726c382aaaa5db79f6f860c3e5fdfd56a3c257619"
+ },
+ "val": {
+  "n": 995,
+  "sha256": "d916230d9a5eb5ea636df280343fb8b612daefd24312e9320e607ef679f2f1c7"
+ },
+ "test": {
+  "n": 2537,
+  "sha256": "dcb5defadbf177743f14f0a9a74b3d95129c348e7388347770a58dbffd51c100"
+ }
+}

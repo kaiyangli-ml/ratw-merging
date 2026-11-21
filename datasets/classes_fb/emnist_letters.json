@@ -1,0 +1,34 @@
+{
+ "classnames": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "U",
+  "V",
+  "W",
+  "X",
+  "Y",
+  "Z"
+ ],
+ "templates": [
+  "a photo of the digit character: \"{}\"."
+ ],
+ "source": "fusion_bench.tasks.clip_classification (emnist_letters)"
+}

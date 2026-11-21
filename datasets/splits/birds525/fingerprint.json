@@ -1,0 +1,16 @@
+{
+ "task": "birds525",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 84635,
+  "sha256": "27f4db2828cfd07539411b70658f1a2bd3128aeecf7ca9a66dbf51b93a0c72b3"
+ },
+ "val": {
+  "n": 2625,
+  "sha256": "11a4c71a5699cb4ee298e0b10f69d621a59200fd21bce002c72b8fb4c8e5d486"
+ },
+ "test": {
+  "n": 2625,
+  "sha256": "83e5464fef0bc2db75eaf34033d4095f99133ffc08491d15d6c4cb196bf12386"
+ }
+}

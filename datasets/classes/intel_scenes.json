@@ -1,0 +1,14 @@
+{
+ "classnames": [
+  "buildings",
+  "forest",
+  "glacier",
+  "mountain",
+  "sea",
+  "street"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

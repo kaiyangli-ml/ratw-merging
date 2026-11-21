@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "parasitized blood cell",
+  "uninfected blood cell"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "official (TFDS malaria label order: parasitized, uninfected)"
+}

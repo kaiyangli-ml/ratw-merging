@@ -1,0 +1,16 @@
+{
+ "task": "vietnamese_food",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 15793,
+  "sha256": "27722cb7f60901fdf200a54aa7c80a2bcaad0462563f8fce5f90ffab6ea81daa"
+ },
+ "val": {
+  "n": 1755,
+  "sha256": "a3ca91f4fc7aefdf7ce900048b32d5017cb21552e70bb9ccecca52bc07822236"
+ },
+ "test": {
+  "n": 5040,
+  "sha256": "ed9ab2033e69a74a07f2febbff16ad2df16dbff9a02b44ee336315e10cb7b792"
+ }
+}

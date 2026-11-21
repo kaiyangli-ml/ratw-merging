@@ -1,0 +1,16 @@
+{
+ "task": "fruit_ripeness",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3599,
+  "sha256": "f05a4193f6e8a39c5c79b68b90ef0f7085aa12511b48e7b6f42ab5d10bfad658"
+ },
+ "val": {
+  "n": 400,
+  "sha256": "fbc03f52ef957a2b6902182b4c1f601d100b25998bb95c37d2370c6b5d8645c4"
+ },
+ "test": {
+  "n": 1000,
+  "sha256": "cbcaa5565a141b6a6b9ee08a64e8e3cc02c0900d045e067d39d6fc6f0e63e241"
+ }
+}

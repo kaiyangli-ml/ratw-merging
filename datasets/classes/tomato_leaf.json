@@ -1,0 +1,29 @@
+{
+ "classnames": [
+  "A healthy tomato leaf",
+  "A tomato leaf with Leaf Mold",
+  "A tomato leaf with Target Spot",
+  "A tomato leaf with Late Blight",
+  "A tomato leaf with Early Blight",
+  "A tomato leaf with Bacterial Spot",
+  "A tomato leaf with Septoria Leaf Spot",
+  "A tomato leaf with Tomato Yellow Leaf Curl Virus",
+  "A tomato leaf with Spider Mites Two-spotted Spider Mite"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data",
+ "label_values": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  9
+ ],
+ "note": "9 of 10 named classes occur in the data"
+}

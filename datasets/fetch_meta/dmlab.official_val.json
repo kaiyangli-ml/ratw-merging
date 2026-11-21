@@ -1,0 +1,10 @@
+{
+ "task": "dmlab",
+ "hub_repo": "dpdl-benchmark/dmlab",
+ "revision": "7aab61e4d631dfda6df77acf2cb543980ff794d0",
+ "hub_split": "validation",
+ "rows": 22628,
+ "skipped_unreadable": [],
+ "seconds": 221,
+ "added": "2026-09-30 fetch_official_val.py (v3 copy)"
+}

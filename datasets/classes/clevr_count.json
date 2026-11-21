@@ -1,0 +1,16 @@
+{
+ "classnames": [
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

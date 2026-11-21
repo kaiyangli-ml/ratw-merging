@@ -1,0 +1,46 @@
+{
+ "task": "vietnamese_food",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 15793,
+  "val": 1755,
+  "test": 5040
+ },
+ "n_classes": 30,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 25,
+  "train_in_val": 6,
+  "val_in_test": 2
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 15793,
+   "near": 70,
+   "fraction": 0.0044
+  },
+  "val_vs_test": {
+   "checked": 1755,
+   "near": 2,
+   "fraction": 0.0011
+  },
+  "train_vs_val": {
+   "checked": 15793,
+   "near": 22,
+   "fraction": 0.0014
+  }
+ }
+}

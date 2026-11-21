@@ -1,0 +1,16 @@
+{
+ "task": "fashion_mnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 54000,
+  "sha256": "de3514fbb486444fbace96e7439cef8af58a3dc1fbca71d424577fcfa424b866"
+ },
+ "val": {
+  "n": 6000,
+  "sha256": "7532c8dd24514457a19d8835dd21ec0396cc5e840fcda171d34ecb816dc841ee"
+ },
+ "test": {
+  "n": 10000,
+  "sha256": "1430502e4f8869677b4a63977d089e970c9454646539d8ae03f179b9ad090887"
+ }
+}

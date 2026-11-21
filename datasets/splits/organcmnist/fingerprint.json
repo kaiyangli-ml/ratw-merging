@@ -1,0 +1,16 @@
+{
+ "task": "organcmnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 12975,
+  "sha256": "314da243659c7e8df4c042147469f024524d2d4082362698c43ff71014915534"
+ },
+ "val": {
+  "n": 2392,
+  "sha256": "55b13f450f1d6d80619eeaca673a40f4b9c1ee8ad2e6a4f0f95cac938b281f1a"
+ },
+ "test": {
+  "n": 8216,
+  "sha256": "92cc65b44fa17ec4da33803dcbdc8616a8c9416d8d5ddc4779fc471e0d846e9c"
+ }
+}

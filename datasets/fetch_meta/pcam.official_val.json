@@ -1,0 +1,10 @@
+{
+ "task": "pcam",
+ "hub_repo": "1aurent/PatchCamelyon",
+ "revision": "e4bd149e7a868a9d811fdd9f9a9fb78c05c104ab",
+ "hub_split": "valid",
+ "rows": 32768,
+ "skipped_unreadable": [],
+ "seconds": 47,
+ "added": "2026-09-30 fetch_official_val.py (v3 copy)"
+}

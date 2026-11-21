@@ -1,0 +1,16 @@
+{
+ "task": "stanford_cars",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 7337,
+  "sha256": "a793fe3581d62c1748acbb74debf23642aa4138dbbcbac0686be37d87373ee92"
+ },
+ "val": {
+  "n": 784,
+  "sha256": "c05054d01639d9407b22e9a9a44f07b78e11027984a002c78f1ce074a367c9c5"
+ },
+ "test": {
+  "n": 8041,
+  "sha256": "6bf03ff66c54523f3a430f6175f22244df5d3b9704d56d6035cb5ab7d1ae6868"
+ }
+}

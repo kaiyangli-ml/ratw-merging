@@ -1,0 +1,50 @@
+{
+ "task": "tiny_imagenet",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet",
+   "train-00001.parquet",
+   "train-00002.parquet",
+   "train-00003.parquet",
+   "train-00004.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 88352,
+  "val": 9822,
+  "test": 4923
+ },
+ "n_classes": 200,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 2,
+  "train_in_val": 3,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 20000,
+   "near": 26,
+   "fraction": 0.0013
+  },
+  "val_vs_test": {
+   "checked": 9822,
+   "near": 21,
+   "fraction": 0.0021
+  },
+  "train_vs_val": {
+   "checked": 20000,
+   "near": 28,
+   "fraction": 0.0014
+  }
+ }
+}

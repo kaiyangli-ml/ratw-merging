@@ -1,0 +1,16 @@
+{
+ "task": "fgvc_aircraft",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3034,
+  "sha256": "73189c2de419930cc281e252d2680040a163145797863e7d1597df63ca52087c"
+ },
+ "val": {
+  "n": 300,
+  "sha256": "3e32ffce73b70d673c94c758ea1a7cd7364197f67b516015a364f887bc3ced7e"
+ },
+ "test": {
+  "n": 3333,
+  "sha256": "5b9adfcf6f9a91f294c338d35f5826572fd08a8eb71396a205748b12ede11b33"
+ }
+}

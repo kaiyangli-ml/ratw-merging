@@ -1,0 +1,20 @@
+{
+ "classnames": [
+  "afro",
+  "classical",
+  "country",
+  "disco",
+  "electro",
+  "jazz",
+  "latin",
+  "metal",
+  "pop",
+  "rap",
+  "reggae",
+  "rock"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

@@ -1,0 +1,22 @@
+{
+  "cpu_tests_passed": 18,
+  "native_formula_checks": [
+    "TIESsum/mean",
+    "TSVnativefivefactor",
+    "IsoCTScommon/tasksubspaces",
+    "ACEnativemean/gate",
+    "DOGElossandgradient",
+    "RegMean/Fisherkeywordcallback",
+    "RegMean++24layercoverage"
+  ],
+  "configuration_checks": [
+    "55settings",
+    "11methodcounts",
+    "G2",
+    "B32metadatareject",
+    "dynamicTail20",
+    "gamma0tiebreak",
+    "nativeconfigurationconstructors"
+  ],
+  "l14_gpu_experiment": "Not run; destination assets required"
+}

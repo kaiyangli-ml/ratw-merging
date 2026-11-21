@@ -1,0 +1,16 @@
+{
+ "task": "intel_scenes",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 12626,
+  "sha256": "85b5e960b69c2b5355bdb4f52f9cc5c52d7d001a88b4c04823e486eff1ce405e"
+ },
+ "val": {
+  "n": 1402,
+  "sha256": "2300c62dde6f59dd0897462b143d8641913b3bdd706b981fead8e61c26dd45a7"
+ },
+ "test": {
+  "n": 3000,
+  "sha256": "5059ae4928a3f90f1fcf55f200e35b2c6d8eee46ead8d9cbebf374627908da9a"
+ }
+}

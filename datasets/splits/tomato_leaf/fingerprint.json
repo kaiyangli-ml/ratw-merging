@@ -1,0 +1,16 @@
+{
+ "task": "tomato_leaf",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 12787,
+  "sha256": "c35dd1fba1e0fdcecc9477339e248a1d5d0adce7c41f022a391f15d49fdb3677"
+ },
+ "val": {
+  "n": 1422,
+  "sha256": "1431e6093d5439df34bdbfcab4961e40d61162e1e07b5e7122cb0a6a14f0b7bc"
+ },
+ "test": {
+  "n": 3569,
+  "sha256": "e6294eb2c61803039e330dde451a8a36c76ba0be3d8b88a71fe6c0c49e8713a0"
+ }
+}

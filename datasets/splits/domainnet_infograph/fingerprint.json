@@ -1,0 +1,16 @@
+{
+ "task": "domainnet_infograph",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 32422,
+  "sha256": "350aa19a6be8c3fa72b2bfeab52a6f9fc1c82929671c917bddc33dc680ff1139"
+ },
+ "val": {
+  "n": 3601,
+  "sha256": "ede909fe182d960337d29ae9a697f7c12eea725dd63aabb34811f762858815ed"
+ },
+ "test": {
+  "n": 15582,
+  "sha256": "fb9cd370116a7ce1d1fc122729194e8d73b7bcd2680f17af5dac668b50230572"
+ }
+}

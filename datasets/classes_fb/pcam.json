@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "lymph node",
+  "lymph node containing metastatic tumor tissue"
+ ],
+ "templates": [
+  "this is a photo of {}"
+ ],
+ "source": "fusion_bench.tasks.clip_classification (pcam)"
+}

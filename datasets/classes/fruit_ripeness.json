@@ -1,0 +1,12 @@
+{
+ "classnames": [
+  "Raw Banana",
+  "Raw Mango",
+  "Ripe Banana",
+  "Ripe Mango"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

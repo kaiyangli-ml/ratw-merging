@@ -1,0 +1,16 @@
+{
+ "task": "oxford_pets",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3311,
+  "sha256": "bc16c90a37840e465e2b7472f99d3855f7a664965c137139e54085614ef3c40b"
+ },
+ "val": {
+  "n": 369,
+  "sha256": "8fa90eaaeece5eefbb449d6cf22e0bbec673a495c7f57470927ce2836d63381a"
+ },
+ "test": {
+  "n": 3669,
+  "sha256": "89b653303746ebed4b55979b9ba86ad5e9cebb60b6d5c163b95e1205224150a3"
+ }
+}

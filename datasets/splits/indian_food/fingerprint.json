@@ -1,0 +1,16 @@
+{
+ "task": "indian_food",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4774,
+  "sha256": "d1e6f025b5e7249160f7a045e918c8f3091dd2abe2c9681ad9acc06c418b20dc"
+ },
+ "val": {
+  "n": 532,
+  "sha256": "c79cb9fb72541bbdf4e1df974c09e151f86f435152efdb797be306a917540915"
+ },
+ "test": {
+  "n": 941,
+  "sha256": "56a9c52cc38543eb092900b8baa78f66d100c29b28da8994d8e3b3e596f0edb8"
+ }
+}

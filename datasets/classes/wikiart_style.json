@@ -1,0 +1,35 @@
+{
+ "classnames": [
+  "Abstract Expressionism",
+  "Action painting",
+  "Analytical Cubism",
+  "Art Nouveau",
+  "Baroque",
+  "Color Field Painting",
+  "Contemporary Realism",
+  "Cubism",
+  "Early Renaissance",
+  "Expressionism",
+  "Fauvism",
+  "High Renaissance",
+  "Impressionism",
+  "Mannerism Late Renaissance",
+  "Minimalism",
+  "Naive Art Primitivism",
+  "New Realism",
+  "Northern Renaissance",
+  "Pointillism",
+  "Pop Art",
+  "Post Impressionism",
+  "Realism",
+  "Rococo",
+  "Romanticism",
+  "Symbolism",
+  "Synthetic Cubism",
+  "Ukiyo e"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

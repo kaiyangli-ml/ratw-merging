@@ -1,0 +1,16 @@
+{
+ "task": "brain_hemorrhage",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 6540,
+  "sha256": "9b1f8e0569db2f9aa378ea73f12dcc3727fabfa108c9a684f4514a734ff99bbf"
+ },
+ "val": {
+  "n": 724,
+  "sha256": "95841c32b9be12b63e400bcc2a8dd37368c67205a93bcf5382d6214e3d05e170"
+ },
+ "test": {
+  "n": 811,
+  "sha256": "2377e3879fd2e4e95460ad38a99a0c051c7011ab8bd79299d84e8de0c7b41146"
+ }
+}

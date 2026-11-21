@@ -1,0 +1,16 @@
+{
+ "task": "stl10",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4500,
+  "sha256": "8e25c5d8e8f39087fbaae0c27acffd9bc37c6bf83f9377223aababc9ff65f414"
+ },
+ "val": {
+  "n": 500,
+  "sha256": "3e2734e26c06b3d090852068339c2f7f067e228f2b9afc4a1c8c40f5fc814654"
+ },
+ "test": {
+  "n": 8000,
+  "sha256": "0d27669475959706b8d593a39ecf9530e83c1ead387d9b01fcaa540c654afeca"
+ }
+}

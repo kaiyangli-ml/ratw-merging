@@ -1,0 +1,16 @@
+{
+ "task": "galaxy10_decals",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 14346,
+  "sha256": "a3973292a3e121c71bcbce29707aebe578d18abb2e48eaa58c3c36cf33400de2"
+ },
+ "val": {
+  "n": 1598,
+  "sha256": "3cc88cf90ccbc28bf0437f1507fccb6886a68715991d91ed7d27436242203da1"
+ },
+ "test": {
+  "n": 1774,
+  "sha256": "090996b1661b7c50633a77b22895faa72ced688cfeca1bbb5542a6e835a1fd08"
+ }
+}

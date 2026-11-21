@@ -1,0 +1,46 @@
+{
+ "task": "sun397",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 17865,
+  "val": 1985,
+  "test": 19850
+ },
+ "n_classes": 397,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 17865,
+   "near": 47,
+   "fraction": 0.0026
+  },
+  "val_vs_test": {
+   "checked": 1985,
+   "near": 6,
+   "fraction": 0.003
+  },
+  "train_vs_val": {
+   "checked": 17865,
+   "near": 18,
+   "fraction": 0.001
+  }
+ }
+}

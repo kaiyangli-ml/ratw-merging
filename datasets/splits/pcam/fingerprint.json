@@ -1,0 +1,16 @@
+{
+ "task": "pcam",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 215954,
+  "sha256": "c87307846ba0b3d27dacf2c2a0853403bf446244793249ee7fcef4b50312d4fd"
+ },
+ "val": {
+  "n": 32768,
+  "sha256": "f783ffdb4ae566ca5b02b740e9e7c2bb518b6eb5c2e101e4382fe19740c4972f"
+ },
+ "test": {
+  "n": 32768,
+  "sha256": "9558b909b4e50d71cd99c4c03aa65dd7b64324dde4add5a3ca168393099aedf8"
+ }
+}

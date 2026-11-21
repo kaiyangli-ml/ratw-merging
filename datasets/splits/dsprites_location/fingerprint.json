@@ -1,0 +1,16 @@
+{
+ "task": "dsprites_location",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 525174,
+  "sha256": "05d990b265b7ab699086f3c9304ee51a027f4f2b3c6a3fca41f861e8a0ebf9ab"
+ },
+ "val": {
+  "n": 58601,
+  "sha256": "a303c67ba5b3dec126eadfb509203e659523621b20dbc1e2e9ef4507b44b7c8d"
+ },
+ "test": {
+  "n": 73728,
+  "sha256": "8eee64417600e2cd6221691acdfd4824d5358dc0c51d5c2efafd920e6088b3ec"
+ }
+}

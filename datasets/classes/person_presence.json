@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "scene without a person",
+  "scene with a person"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "manual (binary labels 0/1)"
+}

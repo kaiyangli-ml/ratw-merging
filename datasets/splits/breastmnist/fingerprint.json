@@ -1,0 +1,16 @@
+{
+ "task": "breastmnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 545,
+  "sha256": "64a289fea85a499a736d8044f6393d7a38e82215c28a6d2f0751d89a8842b125"
+ },
+ "val": {
+  "n": 78,
+  "sha256": "992f0b793f415104794a5f68cbdfda0d1b94fed0fd34fd260eab8c2725a424f1"
+ },
+ "test": {
+  "n": 156,
+  "sha256": "59464e2ea84243f65e70ef018c965a99e6a06154218edbdae32f97bc0f071900"
+ }
+}

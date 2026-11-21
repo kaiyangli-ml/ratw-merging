@@ -1,0 +1,16 @@
+{
+ "task": "retinamnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 1080,
+  "sha256": "9101049971b5d750c1bc36ea9ad0ff3cd4978d132a73d83ed65c3d50df36d939"
+ },
+ "val": {
+  "n": 120,
+  "sha256": "ade73f2fd546d24bac4c8d08b6eef1345c2645c74b997a3c030e880d1b0af50d"
+ },
+ "test": {
+  "n": 400,
+  "sha256": "5671c96b1b6db4f7df269acaef18225420a32cb3f41fc8fe46d0e4914786d542"
+ }
+}

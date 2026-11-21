@@ -1,0 +1,16 @@
+{
+ "task": "hyper_kvasir",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 8528,
+  "sha256": "edbd8c50e17b080ea4b5050b5653d2d5bd67a228bff310c6b7aefda34935418b"
+ },
+ "val": {
+  "n": 1069,
+  "sha256": "c9ca9945afaa26baa5fbb8fff97146d15cd5856ab720e434c46935f0705652fa"
+ },
+ "test": {
+  "n": 1065,
+  "sha256": "79290f73199a5e06c295fc519af1fb59d6b74a75e6faf601adcab2b94dad0a5b"
+ }
+}

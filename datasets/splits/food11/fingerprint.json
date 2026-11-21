@@ -1,0 +1,16 @@
+{
+ "task": "food11",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 7418,
+  "sha256": "f6a5c2801ff10cf82ac32a379efd0a060834ee4edb4261a1f56289491f71c75a"
+ },
+ "val": {
+  "n": 824,
+  "sha256": "48ae63dbb8a4e1b95e18db787c3e0e1036aad8630bc0ccd76fe92c379ede0479"
+ },
+ "test": {
+  "n": 2750,
+  "sha256": "eddbff1b850096b55f3929f492a86f9f7701d152319e2158e029dc6a09f93316"
+ }
+}

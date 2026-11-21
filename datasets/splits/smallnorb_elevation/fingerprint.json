@@ -1,0 +1,16 @@
+{
+ "task": "smallnorb_elevation",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 19440,
+  "sha256": "4f4504e9200ce4c0a06636f64c7e3de5fac9bfd5a9d57a548fc930036316d94d"
+ },
+ "val": {
+  "n": 4860,
+  "sha256": "0c0aef817358aa5a0a4e46cf6673e1c6edcb227b74fbb886701ed724862433c8"
+ },
+ "test": {
+  "n": 12150,
+  "sha256": "8035b4e2bb6a6801c774ec6df96b5edb4e817411d5d51c54259f9df54a15f1ae"
+ }
+}

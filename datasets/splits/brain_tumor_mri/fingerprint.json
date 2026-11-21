@@ -1,0 +1,16 @@
+{
+ "task": "brain_tumor_mri",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4940,
+  "sha256": "c5ae12479a3522fe0b78e2bac0508eabdfe8e774932c1d6affad6635465992d3"
+ },
+ "val": {
+  "n": 550,
+  "sha256": "8380682588e91e79ce7eb6d989c78891b032094539290343e06fff3eaea8653f"
+ },
+ "test": {
+  "n": 1311,
+  "sha256": "97e0d44ebbb53912e1116e858e0e6a49dde978008f872ca511e57a5dd06d6cd9"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "eurosat",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 19440,
+  "sha256": "88e1b521480dd836c176b5e43dfdc4f53dfee584795391dfff6f34778db4e1c5"
+ },
+ "val": {
+  "n": 2160,
+  "sha256": "38951fded35b4f50b232b2293bbab382b9f9de4f13f3bc6fff00e83a79a3cdce"
+ },
+ "test": {
+  "n": 2700,
+  "sha256": "6a5743be3827ca8fb6b067921c240421f2a3814dc6e7243ce1bc15713931359e"
+ }
+}

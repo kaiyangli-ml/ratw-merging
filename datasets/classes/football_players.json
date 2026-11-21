@@ -1,0 +1,30 @@
+{
+ "classnames": [
+  "alessandro del piero",
+  "andreas iniesta",
+  "andriy shevchenko",
+  "cristiano ronaldo",
+  "didier drogba",
+  "diego maradona",
+  "edinson cavani",
+  "francesco totti",
+  "gianlugi buffon",
+  "iker casillas",
+  "lionel messi",
+  "luka modric",
+  "mohamed salah",
+  "pavel nedved",
+  "pele",
+  "riyan giggs",
+  "roberto baggio",
+  "roberto carlos",
+  "ronaldinho",
+  "ronaldo nazario",
+  "samuel eto",
+  "zlatan ibrahimovic"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

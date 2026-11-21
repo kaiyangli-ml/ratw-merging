@@ -1,0 +1,16 @@
+{
+ "task": "bangla_vs_assamese_script",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 609,
+  "sha256": "6079d44b477961bd9ea68035c7b95b1554564e960881ff4ec7abd0d222089783"
+ },
+ "val": {
+  "n": 70,
+  "sha256": "bf67ceb9c1b6a6c3d55e69706461ce7b73be8a2e00987e6550e9f42efdefa132"
+ },
+ "test": {
+  "n": 300,
+  "sha256": "034dc8e617c4c022894fa6fdfb75c84c4e4790f58cdc93c3a38118020d0743c0"
+ }
+}

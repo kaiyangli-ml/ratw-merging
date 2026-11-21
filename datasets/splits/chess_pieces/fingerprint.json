@@ -1,0 +1,16 @@
+{
+ "task": "chess_pieces",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 2334,
+  "sha256": "58b28d41bfbc22743ddcb4edfb71cf1e1ecf1ef0120b8fd7bef0bb6558a3baa8"
+ },
+ "val": {
+  "n": 257,
+  "sha256": "04e17123715e2044a301f8c73d5c21b8bda65dd3e6a54a50c554d35a3754ab08"
+ },
+ "test": {
+  "n": 595,
+  "sha256": "3a7926a0dfc71c694114ac8c378c2fe5565034a2953302ddbc107339644575fc"
+ }
+}

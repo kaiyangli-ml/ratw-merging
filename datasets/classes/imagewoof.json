@@ -1,0 +1,18 @@
+{
+ "classnames": [
+  "Shih-Tzu",
+  "Rhodesian ridgeback",
+  "Beagle",
+  "English foxhound",
+  "Border terrier",
+  "Australian terrier",
+  "Golden retriever",
+  "Old English sheepdog",
+  "Samoyed",
+  "Dingo"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

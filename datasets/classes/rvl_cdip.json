@@ -1,0 +1,24 @@
+{
+ "classnames": [
+  "advertisement",
+  "budget",
+  "email",
+  "file folder",
+  "form",
+  "handwritten",
+  "invoice",
+  "letter",
+  "memo",
+  "news article",
+  "presentation",
+  "questionnaire",
+  "resume",
+  "scientific publication",
+  "scientific report",
+  "specification"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

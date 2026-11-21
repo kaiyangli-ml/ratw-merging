@@ -1,0 +1,49 @@
+{
+ "task": "organsmnist",
+ "val_source": "published validation split",
+ "val_rows_from": "val",
+ "shards": {
+  "train": [
+   "organsmnist_224.npz"
+  ],
+  "val": [
+   "organsmnist_224.npz"
+  ],
+  "test": [
+   "organsmnist_224.npz"
+  ]
+ },
+ "counts": {
+  "train": 13932,
+  "val": 2452,
+  "test": 8827
+ },
+ "n_classes": 11,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 13932,
+   "near": 19,
+   "fraction": 0.0014
+  },
+  "val_vs_test": {
+   "checked": 2452,
+   "near": 6,
+   "fraction": 0.0024
+  },
+  "train_vs_val": {
+   "checked": 13932,
+   "near": 4,
+   "fraction": 0.0003
+  }
+ }
+}

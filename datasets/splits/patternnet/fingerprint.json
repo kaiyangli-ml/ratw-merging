@@ -1,0 +1,16 @@
+{
+ "task": "patternnet",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 21828,
+  "sha256": "bb63157d53665b2b54e0926da10c1fd3acb253b0aedef829e56ab561a36c6aba"
+ },
+ "val": {
+  "n": 2424,
+  "sha256": "7939736e92e48796bb35ed7fa4ed52b016ab60544dc90b117b9e30f2256ee9c4"
+ },
+ "test": {
+  "n": 6147,
+  "sha256": "41af0768a43755b10438488582cacc6802081d5877b801e1376ea3d5270373ed"
+ }
+}

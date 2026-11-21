@@ -1,0 +1,16 @@
+{
+ "task": "gtsrb",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 23976,
+  "sha256": "8b677fe81406214649efff93a9a69ac0015cd41982dd26967221540dcfa9387a"
+ },
+ "val": {
+  "n": 2664,
+  "sha256": "8d9a0af791408114e44bc887967922aa7dc097b966c8bb0aff5cbfba62a0c95d"
+ },
+ "test": {
+  "n": 12630,
+  "sha256": "54e8260062235694325b1743f681ce6b10077098c5ee73f9efc269701823924b"
+ }
+}

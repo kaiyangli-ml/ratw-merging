@@ -1,0 +1,16 @@
+{
+ "task": "pokemon",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 5070,
+  "sha256": "91edb7e64ee40f3675b0f95d4c7aca3a19106d9295db1aab14e66d3caf1b3309"
+ },
+ "val": {
+  "n": 570,
+  "sha256": "196663fb0511a139063d95418c06fb8d27a84019ef03978068dbb7ef4a26b87b"
+ },
+ "test": {
+  "n": 1351,
+  "sha256": "4c95db449b385edfb5178a769aa7a7d62c5eed4913f49572bb9ed3a55edaedce"
+ }
+}

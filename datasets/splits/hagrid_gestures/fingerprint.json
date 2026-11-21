@@ -1,0 +1,16 @@
+{
+ "task": "hagrid_gestures",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 14591,
+  "sha256": "46524d8dee9900e9223860d570e5e2d6369f090e92ca55de14aa507d21d56082"
+ },
+ "val": {
+  "n": 1728,
+  "sha256": "597495c6008fde6a211145b0c875ce63bc420229f52bfbcdfa91afe10e767efd"
+ },
+ "test": {
+  "n": 2880,
+  "sha256": "b8bed5e9b5c3e276bc6923ae1aee51a2a0e17f679c074effa79adfeb51dc9c67"
+ }
+}

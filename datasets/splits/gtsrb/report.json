@@ -1,0 +1,47 @@
+{
+ "task": "gtsrb",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet",
+   "train-00001.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 23976,
+  "val": 2664,
+  "test": 12630
+ },
+ "n_classes": 43,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 20000,
+   "near": 810,
+   "fraction": 0.0405
+  },
+  "val_vs_test": {
+   "checked": 2664,
+   "near": 100,
+   "fraction": 0.0375
+  },
+  "train_vs_val": {
+   "checked": 20000,
+   "near": 622,
+   "fraction": 0.0311
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "rendered_sst2",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 6224,
+  "sha256": "ac1b8d8dba4f4bf814299bc3c549c770db294c56244943856c9637e939bcf060"
+ },
+ "val": {
+  "n": 690,
+  "sha256": "2f41b46e7810ad7a6ec24bd0c6e5ca077c4c4c6fa0516c8b0e697c6f703ca2a0"
+ },
+ "test": {
+  "n": 1821,
+  "sha256": "14ee7b7786d5a1e98f886b0ed8f298ca0a60322a8df7ee730a5cd1e79d8e4d2f"
+ }
+}

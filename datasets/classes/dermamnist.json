@@ -1,0 +1,15 @@
+{
+ "classnames": [
+  "actinic keratoses and intraepithelial carcinoma",
+  "basal cell carcinoma",
+  "benign keratosis-like lesions",
+  "dermatofibroma",
+  "melanoma",
+  "melanocytic nevi",
+  "vascular lesions"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "MedMNIST info.py"
+}

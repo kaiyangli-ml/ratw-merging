@@ -1,0 +1,2117 @@
+{
+  "schema_version": 1,
+  "description": "Exact ordered Native candidate grids used by both CLIP backbones; each entry is one complete parameter configuration.",
+  "backbones": [
+    "ViT-L/14",
+    "ViT-B/32"
+  ],
+  "task_counts": [
+    8,
+    14,
+    20,
+    50,
+    100
+  ],
+  "native_grids": {
+    "task_arithmetic": [
+      {
+        "scaling_factor": 0.01
+      },
+      {
+        "scaling_factor": 0.02
+      },
+      {
+        "scaling_factor": 0.03
+      },
+      {
+        "scaling_factor": 0.05
+      },
+      {
+        "scaling_factor": 0.07
+      },
+      {
+        "scaling_factor": 0.15
+      },
+      {
+        "scaling_factor": 0.1
+      },
+      {
+        "scaling_factor": 0.2
+      },
+      {
+        "scaling_factor": 0.3
+      },
+      {
+        "scaling_factor": 0.4
+      },
+      {
+        "scaling_factor": 0.5
+      },
+      {
+        "scaling_factor": 0.7
+      },
+      {
+        "scaling_factor": 1.0
+      }
+    ],
+    "fisher": [
+      {
+        "num_fisher_examples": 64,
+        "normalize_fisher_weight": true
+      },
+      {
+        "num_fisher_examples": 64,
+        "normalize_fisher_weight": false
+      },
+      {
+        "num_fisher_examples": 128,
+        "normalize_fisher_weight": true
+      },
+      {
+        "num_fisher_examples": 128,
+        "normalize_fisher_weight": false
+      },
+      {
+        "num_fisher_examples": 256,
+        "normalize_fisher_weight": true
+      },
+      {
+        "num_fisher_examples": 256,
+        "normalize_fisher_weight": false
+      },
+      {
+        "num_fisher_examples": 512,
+        "normalize_fisher_weight": true
+      },
+      {
+        "num_fisher_examples": 512,
+        "normalize_fisher_weight": false
+      },
+      {
+        "num_fisher_examples": 1024,
+        "normalize_fisher_weight": true
+      },
+      {
+        "num_fisher_examples": 1024,
+        "normalize_fisher_weight": false
+      }
+    ],
+    "ties_merging": [
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 5,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 5,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 5,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 1.3
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 1.3
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 1.3
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 5,
+        "scaling_factor": 1.3
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 1.6
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 1.6
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 1.6
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 2.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 2.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 2.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 2.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 2.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 2.5
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 10,
+        "scaling_factor": 3.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 20,
+        "scaling_factor": 3.0
+      },
+      {
+        "merge_func": "mean",
+        "threshold": 30,
+        "scaling_factor": 3.0
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.01
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.01
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.01
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.02
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.02
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.02
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.03
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.03
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.03
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.05
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.05
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.05
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.07
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.07
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.07
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.1
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.1
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.1
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 5,
+        "scaling_factor": 0.1
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.15
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.15
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.15
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 5,
+        "scaling_factor": 0.15
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.2
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.2
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.2
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 5,
+        "scaling_factor": 0.2
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.3
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.3
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.3
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 5,
+        "scaling_factor": 0.3
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.4
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.4
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.4
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.5
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 0.7
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 10,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 20,
+        "scaling_factor": 1.0
+      },
+      {
+        "merge_func": "sum",
+        "threshold": 30,
+        "scaling_factor": 1.0
+      }
+    ],
+    "tsv_m": [
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 0.2
+      },
+      {
+        "alpha": 0.3
+      },
+      {
+        "alpha": 0.5
+      },
+      {
+        "alpha": 0.7
+      },
+      {
+        "alpha": 0.8
+      },
+      {
+        "alpha": 0.9
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 1.1
+      },
+      {
+        "alpha": 1.2
+      },
+      {
+        "alpha": 1.4
+      },
+      {
+        "alpha": 1.6
+      },
+      {
+        "alpha": 2.0
+      },
+      {
+        "alpha": 2.5
+      },
+      {
+        "alpha": 3.0
+      }
+    ],
+    "iso_cts": [
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.1
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.2
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.3
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.4
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.5
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.6
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.7
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.8
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 2.0,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 2.5,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 3.0,
+        "common_space_fraction": 0.9
+      },
+      {
+        "scaling_factor": 0.5,
+        "common_space_fraction": 0.95
+      },
+      {
+        "scaling_factor": 1.0,
+        "common_space_fraction": 0.95
+      },
+      {
+        "scaling_factor": 1.5,
+        "common_space_fraction": 0.95
+      }
+    ],
+    "regmean": [
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 1.0
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 1.0
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 1.0
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 1.0
+      }
+    ],
+    "regmean_plusplus": [
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 256,
+        "reduce_non_diagonal_ratio": 1.0
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.5
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.6
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.7
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.8
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 512,
+        "reduce_non_diagonal_ratio": 1.0
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 128,
+        "reduce_non_diagonal_ratio": 0.95
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.9
+      },
+      {
+        "num_regmean_examples": 1024,
+        "reduce_non_diagonal_ratio": 0.95
+      }
+    ],
+    "lot": [
+      {
+        "scaling_factor": 0.5,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 0.7,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 0.9,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.0,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.1,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.2,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.3,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.5,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 1.7,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      },
+      {
+        "scaling_factor": 2.0,
+        "num_exemplars": 64,
+        "exemplar_seed": 0
+      }
+    ],
+    "wudi": [
+      {
+        "iter_num": 100
+      },
+      {
+        "iter_num": 200
+      },
+      {
+        "iter_num": 400
+      },
+      {
+        "iter_num": 800
+      },
+      {
+        "iter_num": 1600
+      },
+      {
+        "iter_num": 3200
+      },
+      {
+        "iter_num": 6400
+      },
+      {
+        "iter_num": 12800
+      }
+    ],
+    "ace_merging": [
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.0001,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.001,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 0.01,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-05,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-06,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.1,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.2,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.3,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.4,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.5,
+        "scaling_factor": 2.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 0.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 0.75
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 1.0
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 1.25
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 1.5
+      },
+      {
+        "eps": 1e-07,
+        "k_frac": 0.6,
+        "scaling_factor": 2.0
+      }
+    ]
+  },
+  "candidate_counts": {
+    "task_arithmetic": 13,
+    "fisher": 10,
+    "ties_merging": 71,
+    "tsv_m": 15,
+    "iso_cts": 57,
+    "regmean": 28,
+    "regmean_plusplus": 18,
+    "lot": 10,
+    "wudi": 8,
+    "ace_merging": 216
+  },
+  "rw_gamma_grid": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    3
+  ],
+  "selection": {
+    "objective": "maximum validation task-mean accuracy",
+    "tie_break": [
+      "smaller gamma",
+      "lexicographically smaller canonical JSON of native parameters"
+    ],
+    "canonical_json": {
+      "sort_keys": true,
+      "separators": [
+        ",",
+        ":"
+      ]
+    }
+  },
+  "upstream_grid_file_sha256": "ae63e13dca086f900c278f966799291146a79a1d7940901987051de2763f9dbd"
+}

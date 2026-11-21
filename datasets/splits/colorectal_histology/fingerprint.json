@@ -1,0 +1,16 @@
+{
+ "task": "colorectal_histology",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 3616,
+  "sha256": "0b512b962e3b8349cdc786f68b6ed7035398ef097be787adea815b1fd0a79db5"
+ },
+ "val": {
+  "n": 401,
+  "sha256": "acad81cc408421ec0481768b978ca2acb1583aa7c5ee7a67587e79c4d7434644"
+ },
+ "test": {
+  "n": 983,
+  "sha256": "d225269c9a5ee489a0affcbed33134dc67d4ef8b064234a8b3d6a250e91b1863"
+ }
+}

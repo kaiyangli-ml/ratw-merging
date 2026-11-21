@@ -1,0 +1,13 @@
+{
+ "classnames": [
+  "downdog",
+  "goddess",
+  "plank",
+  "tree",
+  "warrior2"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

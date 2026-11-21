@@ -1,0 +1,16 @@
+{
+ "task": "imagewoof",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 8122,
+  "sha256": "7756139521b4cfc8a41fa321451af62f2574df83fce0d80ce7375aee594933bd"
+ },
+ "val": {
+  "n": 901,
+  "sha256": "ba8a5b1fb029719dfcc1bf7bf61c66f575cb3689b065aacbc38499c494e5f95f"
+ },
+ "test": {
+  "n": 1179,
+  "sha256": "db7a337edb34cb05de0d0019ada8eb2983c89f969f9e15272d0a3ad8705dee5d"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "rsscn7",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 2016,
+  "sha256": "1628e0bc05d4c14b6de9733c142fb72f70f1e6221ae267d12a8ae1c43656fa96"
+ },
+ "val": {
+  "n": 224,
+  "sha256": "196d87b89d4eb64e3503807986ce3b690af7817feb99b98a0b425e92c577c640"
+ },
+ "test": {
+  "n": 560,
+  "sha256": "1ac80a502e545a35525551854d7afdce8f6e85b8c68b6333bc4bdf682720938c"
+ }
+}

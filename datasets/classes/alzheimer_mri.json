@@ -1,0 +1,12 @@
+{
+ "classnames": [
+  "Mild Demented",
+  "Moderate Demented",
+  "Non Demented",
+  "Very Mild Demented"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

@@ -1,0 +1,10 @@
+{
+ "task": "eeg_seizure_spectrogram",
+ "hub_repo": "JLB-JLB/seizure_detection_224x224_raw_frequency",
+ "revision": "0682115a351da5efed751d712719688c2e937b64",
+ "hub_split": "eval",
+ "rows": 20923,
+ "skipped_unreadable": [],
+ "seconds": 28,
+ "added": "2026-09-30 fetch_official_val.py (v3 copy)"
+}

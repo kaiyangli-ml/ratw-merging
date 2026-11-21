@@ -1,0 +1,16 @@
+{
+ "task": "caltech256",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 22311,
+  "sha256": "79b3c9c206ebed09567451bf4cf4a334814f92a71e38eff3d9ed97454cce5d21"
+ },
+ "val": {
+  "n": 2479,
+  "sha256": "ce3eca0612934580e23839f91d01120c0ddc032eae5f3d0be933458f1c421698"
+ },
+ "test": {
+  "n": 3061,
+  "sha256": "5627f22e503dd6cf747b1801d5346dbcab4e8d580346c788799b8e372fff6cb0"
+ }
+}

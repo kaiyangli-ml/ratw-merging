@@ -1,0 +1,610 @@
+[
+ {
+  "set": "50",
+  "key": "iso_c",
+  "tag": "ext0",
+  "points": [
+   {
+    "scaling_factor": 0.1
+   },
+   {
+    "scaling_factor": 0.2
+   },
+   {
+    "scaling_factor": 0.3
+   },
+   {
+    "scaling_factor": 0.4
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "iso_cts",
+  "tag": "ext0",
+  "points": [
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.6
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.4
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "iso_cts",
+  "tag": "ext1",
+  "points": [
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.6
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.6
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "iso_cts",
+  "tag": "ext2",
+  "points": [
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.5
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "ties_merging",
+  "tag": "ext0",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.05
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.02
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "ties_merging",
+  "tag": "ext1",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.05
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "ties_merging",
+  "tag": "ext2",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "wudi",
+  "tag": "ext0",
+  "points": [
+   {
+    "iter_num": 25600
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "regmean",
+  "tag": "ext0",
+  "points": [
+   {
+    "reduce_non_diagonal_ratio": 0.9,
+    "num_regmean_examples": 128
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.9,
+    "num_regmean_examples": 1024
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.95,
+    "num_regmean_examples": 128
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.95,
+    "num_regmean_examples": 1024
+   }
+  ]
+ },
+ {
+  "set": "50",
+  "key": "fisher_merging",
+  "tag": "ext0",
+  "points": [
+   {
+    "num_fisher_examples": 1024,
+    "normalize_fisher_weight": true
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_c",
+  "tag": "ext0",
+  "points": [
+   {
+    "scaling_factor": 0.1
+   },
+   {
+    "scaling_factor": 0.2
+   },
+   {
+    "scaling_factor": 0.3
+   },
+   {
+    "scaling_factor": 0.4
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_cts",
+  "tag": "ext0",
+  "points": [
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.2,
+    "common_space_fraction": 0.6
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_cts",
+  "tag": "ext1",
+  "points": [
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.3,
+    "common_space_fraction": 0.6
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_cts",
+  "tag": "ext2",
+  "points": [
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 0.4,
+    "common_space_fraction": 0.6
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_cts",
+  "tag": "ext3",
+  "points": [
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.3
+   },
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.5
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.3
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "iso_cts",
+  "tag": "ext4",
+  "points": [
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.4
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.5
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "ties_merging",
+  "tag": "ext0",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 40,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "ties_merging",
+  "tag": "ext1",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 50,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "ties_merging",
+  "tag": "ext2",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 60,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "ties_merging",
+  "tag": "ext3",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.01
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.02
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.03
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 80,
+    "scaling_factor": 0.05
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "wudi",
+  "tag": "ext0",
+  "points": [
+   {
+    "iter_num": 25600
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "regmean",
+  "tag": "ext0",
+  "points": [
+   {
+    "reduce_non_diagonal_ratio": 0.9,
+    "num_regmean_examples": 128
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.9,
+    "num_regmean_examples": 1024
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.95,
+    "num_regmean_examples": 128
+   },
+   {
+    "reduce_non_diagonal_ratio": 0.95,
+    "num_regmean_examples": 1024
+   }
+  ]
+ },
+ {
+  "set": "100",
+  "key": "fisher_merging",
+  "tag": "ext0",
+  "points": [
+   {
+    "num_fisher_examples": 1024,
+    "normalize_fisher_weight": true
+   }
+  ]
+ },
+ {
+  "set": "20",
+  "key": "iso_cts",
+  "tag": "ext0",
+  "points": [
+   {
+    "scaling_factor": 0.5,
+    "common_space_fraction": 0.95
+   },
+   {
+    "scaling_factor": 1.0,
+    "common_space_fraction": 0.95
+   },
+   {
+    "scaling_factor": 1.5,
+    "common_space_fraction": 0.95
+   }
+  ]
+ },
+ {
+  "set": "20",
+  "key": "ties_merging",
+  "tag": "ext0",
+  "points": [
+   {
+    "merge_func": "mean",
+    "threshold": 5,
+    "scaling_factor": 0.5
+   },
+   {
+    "merge_func": "mean",
+    "threshold": 5,
+    "scaling_factor": 0.7
+   },
+   {
+    "merge_func": "mean",
+    "threshold": 5,
+    "scaling_factor": 1.0
+   },
+   {
+    "merge_func": "mean",
+    "threshold": 5,
+    "scaling_factor": 1.3
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 5,
+    "scaling_factor": 0.1
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 5,
+    "scaling_factor": 0.15
+   }
+  ]
+ },
+ {
+  "set": "20",
+  "key": "ties_merging",
+  "tag": "ext1",
+  "points": [
+   {
+    "merge_func": "sum",
+    "threshold": 5,
+    "scaling_factor": 0.2
+   },
+   {
+    "merge_func": "sum",
+    "threshold": 5,
+    "scaling_factor": 0.3
+   }
+  ]
+ }
+]

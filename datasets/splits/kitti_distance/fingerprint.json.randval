@@ -1,0 +1,16 @@
+{
+ "task": "kitti_distance",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 5712,
+  "sha256": "014e30c33294aa73c331dece6772c33654341556189f3d05248b59050286eb5c"
+ },
+ "val": {
+  "n": 635,
+  "sha256": "5d220b9f04bf592f0a2d5cc52fc352f4e153348ca5ba8312a6db89d73220fec4"
+ },
+ "test": {
+  "n": 711,
+  "sha256": "c46ae929b8a056bbf1fe51e752e597d3a9eea81b44f6642bc212566cb37d0777"
+ }
+}

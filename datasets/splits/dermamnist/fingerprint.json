@@ -1,0 +1,16 @@
+{
+ "task": "dermamnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 7007,
+  "sha256": "20c4b20b63b9fd600aee95a51a9385b0281401805303eaf174f339b7be622a6f"
+ },
+ "val": {
+  "n": 1003,
+  "sha256": "ddb8a1d3547a14559e118d011f1370f62e08514f5c999b1821749cc3fc68542a"
+ },
+ "test": {
+  "n": 2005,
+  "sha256": "0bc7ab19e7aee932039aa5653285bfceff303f2956f522532dd77bdad51c7cd9"
+ }
+}

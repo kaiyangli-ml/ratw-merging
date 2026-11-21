@@ -1,0 +1,36 @@
+{
+  "backbone": "vit_l14",
+  "clip_model": "openai/clip-vit-large-patch14",
+  "dataset_root": "/abs/path/to/ratw-merging/datasets",
+  "expert_checkpoint_root": "/abs/path/to/experts/clip-vit-large-patch14",
+  "expert_checkpoint_pattern": "{data_task}/vision_model",
+  "experts_map": null,
+  "output_root": "/abs/path/to/outputs/ratw_l14",
+  "task_counts": [
+    8,
+    14,
+    20,
+    50,
+    100
+  ],
+  "methods": [
+    "regmean",
+    "lot",
+    "fisher",
+    "regmean_plusplus",
+    "doge",
+    "wudi",
+    "task_arithmetic",
+    "ties_merging",
+    "tsv_m",
+    "iso_cts",
+    "ace_merging"
+  ],
+  "seed": 0,
+  "validation_batch_size": 128,
+  "test_batch_size": 64,
+  "preprocess_batch_size": 64,
+  "loader_workers": 2,
+  "cpu_threads": 4,
+  "gpu_cache_gib": 0
+}

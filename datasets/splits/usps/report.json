@@ -1,0 +1,46 @@
+{
+ "task": "usps",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 6564,
+  "val": 727,
+  "test": 2007
+ },
+ "n_classes": 10,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 6564,
+   "near": 2349,
+   "fraction": 0.3579
+  },
+  "val_vs_test": {
+   "checked": 727,
+   "near": 247,
+   "fraction": 0.3398
+  },
+  "train_vs_val": {
+   "checked": 6564,
+   "near": 1700,
+   "fraction": 0.259
+  }
+ }
+}

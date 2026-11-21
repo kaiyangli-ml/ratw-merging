@@ -1,0 +1,16 @@
+{
+ "task": "stanford_dogs",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 12911,
+  "sha256": "3d9b7bd2e3ac67c1acc91255f09b8a2ca3aae5c0ce89ae06a5793fb11358c66b"
+ },
+ "val": {
+  "n": 1441,
+  "sha256": "bf8e4d152a98b1c3bae9711ad6b19f421a93581afc8cfb7c04b2fc5d7412db74"
+ },
+ "test": {
+  "n": 6174,
+  "sha256": "863c14ae385c216c0fd5b76103918ab4583c487d62941e311f1752ea65ca5b83"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "wonders_of_world",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 2422,
+  "val": 270,
+  "test": 381
+ },
+ "n_classes": 12,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 2422,
+   "near": 168,
+   "fraction": 0.0694
+  },
+  "val_vs_test": {
+   "checked": 270,
+   "near": 19,
+   "fraction": 0.0704
+  },
+  "train_vs_val": {
+   "checked": 2422,
+   "near": 102,
+   "fraction": 0.0421
+  }
+ }
+}

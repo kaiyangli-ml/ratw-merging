@@ -1,0 +1,28 @@
+{
+ "classnames": [
+  "burger",
+  "butter naan",
+  "chai",
+  "chapati",
+  "chole bhature",
+  "dal makhani",
+  "dhokla",
+  "fried rice",
+  "idli",
+  "jalebi",
+  "kaathi rolls",
+  "kadai paneer",
+  "kulfi",
+  "masala dosa",
+  "momos",
+  "paani puri",
+  "pakode",
+  "pav bhaji",
+  "pizza",
+  "samosa"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

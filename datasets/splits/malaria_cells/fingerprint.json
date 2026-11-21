@@ -1,0 +1,16 @@
+{
+ "task": "malaria_cells",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 19856,
+  "sha256": "89f19adddb13302992a7e4621efb609f5e19ca847790b795cadec811a700dd08"
+ },
+ "val": {
+  "n": 2206,
+  "sha256": "b407afdf18a37b4d5fdc0ee9308502b90478247c99c55359fdc65f1b853127db"
+ },
+ "test": {
+  "n": 5496,
+  "sha256": "2307e39e0542dbfce7f3d0eb3d65c0fe6a7db05c9d374cd31796e58695b6ace0"
+ }
+}

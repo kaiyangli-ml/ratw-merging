@@ -1,0 +1,16 @@
+{
+ "task": "football_players",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 4658,
+  "sha256": "1d360de7188a61fc4b99609388891efca4b8522f27507282619c39dc7f3d5d7e"
+ },
+ "val": {
+  "n": 517,
+  "sha256": "263a6458c17922f01777f696df74cd0b0845381fce7a5363381230cb69a1c4a7"
+ },
+ "test": {
+  "n": 719,
+  "sha256": "6d6c7420d4004b850015561b2c64a84deba6b305c36852300bba9822d4ff8674"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "task": "kitti_distance",
+ "hub_repo": "dpdl-benchmark/kitti",
+ "revision": "b4a41dcbbd9e9021c30feb4091350d5ae3f66c39",
+ "hub_split": "validation",
+ "rows": 423,
+ "label_rule": "VTAB closest_vehicle_distance",
+ "vtab_label_eq_label_distance": 423,
+ "test_consistency_check": {
+  "mirror_test_rows": 711,
+  "found_in_package_test_by_dhash_hamming_le6": 711,
+  "label_agrees": 711,
+  "vtab_label_eq_label_distance": 711
+ },
+ "seconds": 18,
+ "added": "2026-09-30 kitti_val.py (v3 copy)"
+}

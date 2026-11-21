@@ -1,0 +1,16 @@
+{
+ "task": "domainnet_clipart",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 30144,
+  "sha256": "ebb801e684ff75801379bed4dce878dffa1b7e26439d4ed1dc34e70d8b3ef4e2"
+ },
+ "val": {
+  "n": 3354,
+  "sha256": "22778f48ca31fe593aec30dd5a3400b0c3d8b7fe51bc597b902417ac11a8a814"
+ },
+ "test": {
+  "n": 14604,
+  "sha256": "36b86b493e1bc2b3d9491c792ff1282c7f377ffd2ace8604574a63e2d68d071e"
+ }
+}

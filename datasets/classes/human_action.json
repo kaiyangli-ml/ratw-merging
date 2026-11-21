@@ -1,0 +1,23 @@
+{
+ "classnames": [
+  "calling",
+  "clapping",
+  "cycling",
+  "dancing",
+  "drinking",
+  "eating",
+  "fighting",
+  "hugging",
+  "laughing",
+  "listening to music",
+  "running",
+  "sitting",
+  "sleeping",
+  "texting",
+  "using laptop"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

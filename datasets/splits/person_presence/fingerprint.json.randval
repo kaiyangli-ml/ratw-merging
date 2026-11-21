@@ -1,0 +1,16 @@
+{
+ "task": "person_presence",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 180000,
+  "sha256": "bb3b1361b95d9ac56c98348b446d9aa834fca1ad7ab5bac1d4ba86bfa26b5f28"
+ },
+ "val": {
+  "n": 20000,
+  "sha256": "352d6d1ce993f94b0111c58e6bbc45c7a759cd0cd1b339b2420b28fadd79f90c"
+ },
+ "test": {
+  "n": 55762,
+  "sha256": "aa4f040f4e73c444a10be5efa38162b9f0f54c075399854fe88e5d1236398651"
+ }
+}

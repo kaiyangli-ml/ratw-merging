@@ -1,0 +1,19 @@
+{
+ "classnames": [
+  "T - shirt / top",
+  "Trouser",
+  "Pullover",
+  "Dress",
+  "Coat",
+  "Sandal",
+  "Shirt",
+  "Sneaker",
+  "Bag",
+  "Ankle boot"
+ ],
+ "templates": [
+  "a photo of a {}.",
+  "a photo of the {}."
+ ],
+ "source": "fusion_bench.tasks.clip_classification (fashion_mnist)"
+}

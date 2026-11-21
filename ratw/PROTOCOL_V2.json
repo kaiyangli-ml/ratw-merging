@@ -1,0 +1,86 @@
+{
+  "protocol": "rw_vitl14_55 v2 (revised task contract)",
+  "base_bundle": "rw_vitl14_bundle",
+  "base_manifest_sha256": "19efa22429d199ecaa270555f95a17edde8dbe7e254274581f617189505e50b3",
+  "task_package": "<task package>",
+  "replaced_in_place": {
+    "pathmnist": "colorectal_histology",
+    "octmnist": "hyper_kvasir",
+    "pneumoniamnist": "malaria_cells",
+    "rock_paper_scissors": "hagrid_gestures"
+  },
+  "changed_files": [
+    "configs/tasksets.json",
+    "data_contract/classes/colorectal_histology.json",
+    "data_contract/classes/hagrid_gestures.json",
+    "data_contract/classes/hyper_kvasir.json",
+    "data_contract/classes/malaria_cells.json",
+    "data_contract/manifest.json",
+    "data_contract/splits/colorectal_histology/report.json",
+    "data_contract/splits/colorectal_histology/test.npy",
+    "data_contract/splits/colorectal_histology/train.npy",
+    "data_contract/splits/colorectal_histology/val.npy",
+    "data_contract/splits/dmlab/report.json",
+    "data_contract/splits/dmlab/val.npy",
+    "data_contract/splits/eeg_seizure_spectrogram/report.json",
+    "data_contract/splits/eeg_seizure_spectrogram/val.npy",
+    "data_contract/splits/hagrid_gestures/report.json",
+    "data_contract/splits/hagrid_gestures/test.npy",
+    "data_contract/splits/hagrid_gestures/train.npy",
+    "data_contract/splits/hagrid_gestures/val.npy",
+    "data_contract/splits/hyper_kvasir/report.json",
+    "data_contract/splits/hyper_kvasir/test.npy",
+    "data_contract/splits/hyper_kvasir/train.npy",
+    "data_contract/splits/hyper_kvasir/val.npy",
+    "data_contract/splits/kitti_distance/report.json",
+    "data_contract/splits/kitti_distance/val.npy",
+    "data_contract/splits/malaria_cells/report.json",
+    "data_contract/splits/malaria_cells/test.npy",
+    "data_contract/splits/malaria_cells/train.npy",
+    "data_contract/splits/malaria_cells/val.npy",
+    "data_contract/splits/pcam/report.json",
+    "data_contract/splits/pcam/val.npy",
+    "data_contract/splits/person_presence/report.json",
+    "data_contract/splits/person_presence/val.npy",
+    "data_contract/splits/smallnorb_azimuth/report.json",
+    "data_contract/splits/smallnorb_azimuth/train.npy",
+    "data_contract/splits/smallnorb_azimuth/val.npy",
+    "data_contract/splits/smallnorb_elevation/report.json",
+    "data_contract/splits/smallnorb_elevation/train.npy",
+    "data_contract/splits/smallnorb_elevation/val.npy"
+  ],
+  "unchanged": "code, methods, grids, gamma grid, selection, beta definition, replay gate, test evaluator",
+  "reason": "clip100_train 2026-09-30 revision: group re-split val (pcam, person_presence, eeg_seizure_spectrogram, dmlab, kitti_distance, smallnorb_azimuth/elevation incl. new smallnorb train split + retrained experts) and 4 tasks replaced (val/test distribution mismatch)",
+  "code_fixes": [
+    {
+      "file": "run.py",
+      "date": "2026-10-10",
+      "change": "taskpool 'processor': None -> c['clip_model'] (test evaluator crashed in set_classification_task; validation unaffected)"
+    },
+    {
+      "file": "runtime/doge_adapter.py",
+      "date": "2026-10-10",
+      "change": "DOGE optimize_delta: closed-form gradient of the same loss instead of autograd over a per-task loop (same Adam, projection, 400 steps; float rounding only; RW_DOGE_FAST=0 restores autograd)"
+    },
+    {
+      "file": "run.py",
+      "date": "2026-10-10",
+      "change": "loader_workers 2 -> 16 (data loading only, results unchanged); identity check ignores config.loader_workers and code_manifest_sha256; settings frozen earlier keep their stored identity"
+    },
+    {
+      "file": "runtime/doge_adapter.py",
+      "date": "2026-10-11",
+      "change": "cached DOGE-TA run(): task vectors, layer norms, per-layer SVDs, flattened vectors and top-K thresholds are computed once per process and reused across candidates (same operations on the same values; bitwise equal, check_bundle_doge_cache.py); RW_DOGE_CACHE=0 restores the official run()"
+    },
+    {
+      "file": "backend.py, runtime/lowmem_rpp.py",
+      "date": "2026-10-12",
+      "change": "low-GPU-memory RegMean++ for >= 50 tasks: FusionBench run() verbatim except that experts are read layer by layer from model.safetensors (device placement only; bitwise equal to the native run, check_bundle_rpp_lowmem.py); RW_RPP_LOWMEM=0 restores the native run()"
+    },
+    {
+      "file": "protocol.py, runtime/common.py",
+      "date": "2026-10-12",
+      "change": "write(): the temporary name carries the process id (concurrent stage starts raced on '<file>.tmp'); output unchanged"
+    }
+  ]
+}

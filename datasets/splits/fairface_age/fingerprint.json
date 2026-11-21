@@ -1,0 +1,16 @@
+{
+ "task": "fairface_age",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 78023,
+  "sha256": "7e264aaf06b69aa36533ef1c9fd92229511069be91384f56cbc0b436f1f25382"
+ },
+ "val": {
+  "n": 8672,
+  "sha256": "646cb7994909e02da6a02f1c4a19b99e43f88cbf73952a693003c3684d49b428"
+ },
+ "test": {
+  "n": 10954,
+  "sha256": "c287d16709fb2709a799c9066506b79211de62ef70ac14487c8882a8a27b7b45"
+ }
+}

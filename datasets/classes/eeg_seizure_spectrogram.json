@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "background EEG spectrogram",
+  "seizure EEG spectrogram"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "manual (binary labels 0/1)"
+}

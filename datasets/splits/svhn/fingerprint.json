@@ -1,0 +1,16 @@
+{
+ "task": "svhn",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 65931,
+  "sha256": "42bd61c23b254d6e29d811782920beb77189f04860093f79db7f30bdd227da41"
+ },
+ "val": {
+  "n": 7326,
+  "sha256": "83cbcbde2383409c8b47e5038d47f1862f8812d598be5682d5f17110a42a40d6"
+ },
+ "test": {
+  "n": 26032,
+  "sha256": "aab38a891c29023f780e6d2f66059f37428de5ec9b8faac8bb51a906c8749a43"
+ }
+}

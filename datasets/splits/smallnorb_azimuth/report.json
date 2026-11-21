@@ -1,0 +1,64 @@
+{
+ "task": "smallnorb_azimuth",
+ "val_source": "group split: toy instance 9 of every category (source train uses 4,6,7,8,9; test 0,1,2,3,5)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet",
+   "train-00001.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 19440,
+  "val": 4860,
+  "test": 12150
+ },
+ "n_classes": 18,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "val_replaced_2026_09_30": {
+  "previous_val_source": "stratified 10% of train (seed 0)",
+  "instance_match": "TFDS smallnorb 2.0.0 train, key (exact grey pixels, label), else (dHash, label)",
+  "rows_matched": 24300,
+  "rows_matched_by_exact_pixels": 24300,
+  "rows_ambiguous_dropped": 0,
+  "rows_unmatched_dropped": 0,
+  "instance_counts": {
+   "4": 4860,
+   "6": 4860,
+   "7": 4860,
+   "8": 4860,
+   "9": 4860
+  },
+  "train_changed": true,
+  "test_unchanged": true
+ },
+ "near_duplicates_kept (dHash<=2, sampled) [for the previous random val]": {
+  "train_vs_test": {
+   "checked": 20000,
+   "near": 7520,
+   "fraction": 0.376
+  },
+  "val_vs_test": {
+   "checked": 2430,
+   "near": 892,
+   "fraction": 0.3671
+  },
+  "train_vs_val": {
+   "checked": 20000,
+   "near": 7360,
+   "fraction": 0.368
+  }
+ }
+}

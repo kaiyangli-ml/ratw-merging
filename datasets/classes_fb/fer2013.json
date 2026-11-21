@@ -1,0 +1,20 @@
+{
+ "classnames": [
+  "angry",
+  "disgusted",
+  "fearful",
+  "happy",
+  "neutral",
+  "sad",
+  "surprised"
+ ],
+ "templates": [
+  "a photo of a {} looking face.",
+  "a photo of a face showing the emotion: {}.",
+  "a photo of a face looking {}.",
+  "a face that looks {}.",
+  "they look {}.",
+  "look at how {} they are."
+ ],
+ "source": "fusion_bench.tasks.clip_classification (fer2013)"
+}

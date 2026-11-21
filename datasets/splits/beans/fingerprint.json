@@ -1,0 +1,16 @@
+{
+ "task": "beans",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 931,
+  "sha256": "1f75ce0f5cafc07500d2f6d73877098d85854077f11af7fcfad4fad13df54bfb"
+ },
+ "val": {
+  "n": 103,
+  "sha256": "6e8f1d029c3084d53a135407a888f85d9f78afa5a7d231f886c4eddeaa0716c8"
+ },
+ "test": {
+  "n": 128,
+  "sha256": "44d9c605c807b3fa839ee7681d4693a801dd4d25ae99ddd35b27bc607fd5f782"
+ }
+}

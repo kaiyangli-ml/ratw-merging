@@ -1,0 +1,16 @@
+{
+ "task": "whu_rs19",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 724,
+  "sha256": "edaea0184cc23bc5de0b100762aaf3877b9423e7d1dce1f342597fa097e79523"
+ },
+ "val": {
+  "n": 80,
+  "sha256": "03bc61814e32756b8510ab724318a23e849605a4f84606a7b2bb36bdcd4d393e"
+ },
+ "test": {
+  "n": 201,
+  "sha256": "bd250b0e702392f638fd12cc4bfcf814aff7436aaab2cf556f8cdf7685b40c64"
+ }
+}

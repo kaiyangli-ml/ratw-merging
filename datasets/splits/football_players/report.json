@@ -1,0 +1,46 @@
+{
+ "task": "football_players",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 4658,
+  "val": 517,
+  "test": 719
+ },
+ "n_classes": 22,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 0,
+  "train_in_val": 0,
+  "val_in_test": 0
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 4658,
+   "near": 382,
+   "fraction": 0.082
+  },
+  "val_vs_test": {
+   "checked": 517,
+   "near": 30,
+   "fraction": 0.058
+  },
+  "train_vs_val": {
+   "checked": 4658,
+   "near": 290,
+   "fraction": 0.0623
+  }
+ }
+}

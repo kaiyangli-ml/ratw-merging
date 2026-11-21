@@ -1,0 +1,16 @@
+{
+ "task": "usps",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 6564,
+  "sha256": "1dc58d47d26df1a3711fb8cf8a6a43cec93233ac2916e0fd09b465131d503379"
+ },
+ "val": {
+  "n": 727,
+  "sha256": "ac0260397fc3c7fadbc393df9661a8dde68e828c65df034bb0bbb90e15fcd09a"
+ },
+ "test": {
+  "n": 2007,
+  "sha256": "b848ceb54f782a242e69c06b3f3977e199d52ae9abf031ef3c1507303e42c000"
+ }
+}

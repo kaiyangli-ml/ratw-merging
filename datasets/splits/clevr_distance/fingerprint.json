@@ -1,0 +1,16 @@
+{
+ "task": "clevr_distance",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 56700,
+  "sha256": "599668aa8a94f00033dfb32dc6fc8cb6bcf00f92f5c643c3f82d5a438ace3b54"
+ },
+ "val": {
+  "n": 6300,
+  "sha256": "ba8ce2a8163daa6d481aecbec0433258b1557c5abc98b4f83444332ef4083237"
+ },
+ "test": {
+  "n": 15000,
+  "sha256": "3b41fb30002b07dc95dde51ad73f9c886b8d6276c2b09e88e29ff008477b1d08"
+ }
+}

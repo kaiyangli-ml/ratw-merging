@@ -1,0 +1,16 @@
+{
+ "task": "smallnorb_azimuth",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 21870,
+  "sha256": "8c8c0c165161e44c0475ead14091c84ab904e6393b3a61fe68451f7e0a374a87"
+ },
+ "val": {
+  "n": 2430,
+  "sha256": "b3b0eb5cab7f78c0d87c2af0878e87edf7711dc63b24e8757a8dccf3c8b85c24"
+ },
+ "test": {
+  "n": 12150,
+  "sha256": "fb2954a1e8d343262653600c93f282a54d621d427c90c34b911ffdc3962acae1"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "classnames": [
+  "person aged 0-2",
+  "person aged 3-9",
+  "person aged 10-19",
+  "person aged 20-29",
+  "person aged 30-39",
+  "person aged 40-49",
+  "person aged 50-59",
+  "person aged 60-69",
+  "person aged more than 70"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

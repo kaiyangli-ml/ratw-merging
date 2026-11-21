@@ -1,0 +1,16 @@
+{
+ "task": "kmnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 54000,
+  "sha256": "da993872034fbcd8e79d9711953de79c8c8effa1bf325934989bee5426e67f43"
+ },
+ "val": {
+  "n": 6000,
+  "sha256": "d18e1a32920d2e62f65b8c3eef41a6251631ee99ddbf1272dbf14960d8626cab"
+ },
+ "test": {
+  "n": 10000,
+  "sha256": "db6955ef7a9b5bb4898c8e75098ad42df4476e38bb3d871ce8b2c4c8d9307f89"
+ }
+}

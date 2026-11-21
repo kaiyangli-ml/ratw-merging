@@ -1,0 +1,16 @@
+{
+ "task": "asl_hand_gestures",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 25647,
+  "sha256": "91448f5d9748c79c123d8e1819de2cc5b7d75e2b3a78a2029fafc5455697532e"
+ },
+ "val": {
+  "n": 2859,
+  "sha256": "6fe4c8327efd232f8301a1ff283067fabf251ae86f6b2f21874a57c891777eac"
+ },
+ "test": {
+  "n": 7200,
+  "sha256": "5104d907b3e09293b93914b6865cfcf0c72431d8c912344fac8da1088da097c8"
+ }
+}

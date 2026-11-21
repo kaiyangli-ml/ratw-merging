@@ -1,0 +1,16 @@
+{
+ "task": "yoga_poses",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 1542,
+  "sha256": "492b7839702eef4db388593b05674e67813a0364e2c109982e0a6c4868f0db81"
+ },
+ "val": {
+  "n": 176,
+  "sha256": "617c4c5c35139c908c722cfe9b8800f9d7b12bfdaef5f42e8008eaebd6306bfb"
+ },
+ "test": {
+  "n": 321,
+  "sha256": "8456a80f9a555cbb0a1515b3a0f7b0c21763a8f5334f8769a6389fd7b029ba7b"
+ }
+}

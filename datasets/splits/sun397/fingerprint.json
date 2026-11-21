@@ -1,0 +1,16 @@
+{
+ "task": "sun397",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 17865,
+  "sha256": "56e7b29088a18620a5c2d1272e04a6d14305629b4abe4463eed31f4a728df7c4"
+ },
+ "val": {
+  "n": 1985,
+  "sha256": "d3fec476da5cd833d2607413f89b2f8bff2116079e11221003071a5802a7c188"
+ },
+ "test": {
+  "n": 19850,
+  "sha256": "7418ffd799bf2ccfe087f9611be3883318476b4edfa1e0c13ae330711c6233de"
+ }
+}

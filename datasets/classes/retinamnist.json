@@ -1,0 +1,13 @@
+{
+ "classnames": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "MedMNIST info.py"
+}

@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "Fake",
+  "Real"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

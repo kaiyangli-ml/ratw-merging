@@ -1,0 +1,10 @@
+{
+ "classnames": [
+  "brain CT without hemorrhage",
+  "brain CT with hemorrhage"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "manual (binary labels 0/1)"
+}

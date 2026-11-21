@@ -1,0 +1,8 @@
+outputs/
+experts/
+datasets/data/
+datasets/tmp/
+datasets/ckpts/
+__pycache__/
+*.pyc
+.DS_Store

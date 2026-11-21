@@ -1,0 +1,11 @@
+{
+ "classnames": [
+  "angular leaf spot",
+  "bean rust",
+  "healthy"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

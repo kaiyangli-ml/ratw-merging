@@ -1,0 +1,46 @@
+{
+ "task": "yoga_poses",
+ "val_source": "stratified 10% of train (seed 0)",
+ "val_rows_from": "train",
+ "shards": {
+  "train": [
+   "train-00000.parquet"
+  ],
+  "test": [
+   "test-00000.parquet"
+  ]
+ },
+ "counts": {
+  "train": 1542,
+  "val": 176,
+  "test": 321
+ },
+ "n_classes": 5,
+ "classes_missing": {
+  "train": [],
+  "val": [],
+  "test": []
+ },
+ "removed_exact_duplicates": {
+  "train_in_test": 64,
+  "train_in_val": 26,
+  "val_in_test": 5
+ },
+ "near_duplicates_kept (dHash<=2, sampled)": {
+  "train_vs_test": {
+   "checked": 1542,
+   "near": 202,
+   "fraction": 0.131
+  },
+  "val_vs_test": {
+   "checked": 176,
+   "near": 35,
+   "fraction": 0.1989
+  },
+  "train_vs_val": {
+   "checked": 1542,
+   "near": 128,
+   "fraction": 0.083
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "classnames": [
+  "field",
+  "forest",
+  "grass",
+  "industry",
+  "parking",
+  "resident",
+  "river or lake"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "data"
+}

@@ -1,0 +1,16 @@
+{
+ "classnames": [
+  "Collecting Duct, Connecting Tubule",
+  "Distal Convoluted Tubule",
+  "Glomerular endothelial cells",
+  "Interstitial endothelial cells",
+  "Leukocytes",
+  "Podocytes",
+  "Proximal Tubule Segments",
+  "Thick Ascending Limb"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "MedMNIST info.py"
+}

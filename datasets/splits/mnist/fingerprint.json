@@ -1,0 +1,16 @@
+{
+ "task": "mnist",
+ "fingerprint": "first 8 bytes of SHA-1 of the stored image (npz: pixels), uint64",
+ "train": {
+  "n": 54001,
+  "sha256": "8f8251582c4ace72eae5beb4350d89dc6cdd3bd3501af43788dd0e1b7cdd90be"
+ },
+ "val": {
+  "n": 5999,
+  "sha256": "cf206e7bf9dc636d8587134aba4e7ffb1cadcb9c00f39e2bb2bf7f4ecc82e20a"
+ },
+ "test": {
+  "n": 10000,
+  "sha256": "c9c0f0e899b4aab76ff3bc30f09e2a78cdf690cefdfb93bdafd171f70ecff366"
+ }
+}

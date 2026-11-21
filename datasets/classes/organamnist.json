@@ -1,0 +1,19 @@
+{
+ "classnames": [
+  "bladder",
+  "femur-left",
+  "femur-right",
+  "heart",
+  "kidney-left",
+  "kidney-right",
+  "liver",
+  "lung-left",
+  "lung-right",
+  "pancreas",
+  "spleen"
+ ],
+ "templates": [
+  "a photo of a {}"
+ ],
+ "source": "MedMNIST info.py"
+}
