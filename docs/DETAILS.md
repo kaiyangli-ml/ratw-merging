@@ -74,7 +74,7 @@ A restarted stage skips exactly the finished parameter identities; checkpoints a
 ## What this package does not contain
 
 * The vision-language experiments of the paper (InternVL2.5-1B and Qwen2-VL-7B with LoRA experts).
-* The expert checkpoints and the images.
+* The images (download them with `datasets/code/run_prep.sh`). The expert checkpoints are on the Hugging Face Hub (see the README).
 * Logs and raw outputs of our runs.
 * A re-run of `reforge/` outside our environment: its scripts and tests were copied from the working pipeline with the
   cluster-specific launchers removed. `reforge/tests/toy_e2e.py` runs the whole job graph on a tiny randomly initialized CLIP
