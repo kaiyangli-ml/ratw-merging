@@ -12,6 +12,7 @@ number of classes, split sizes and the validation rule.
 
 ```bash
 pip install -r ../requirements.txt                    # pinned pillow / pyarrow / datasets matter for byte-identical images
+export HF_TOKEN=hf_...                                 # recommended: anonymous downloads are rate limited (HTTP 429)
 export HF_DATASETS_CACHE=/large/disk/hf_cache         # optional: the Hugging Face cache also needs space
 ln -s /large/disk/clipmerge100_images data                     # optional: images are written to datasets/data/<task>/
 bash code/run_prep.sh                                 # all 100 tasks; finished tasks are skipped
@@ -42,8 +43,10 @@ the stored image bytes, or of the pixel array for MedMNIST, plus the label) and 
 A single wrong or reordered image makes it fail. If it fails because the upstream data changed or a different Pillow
 version re-encoded images differently, re-download with the versions in `requirements.txt`.
 If a task fails with "rows not addressable" or a digest mismatch, check `data/<task>/meta.json` for `skipped_unreadable`:
-`prep.py` skips rows it cannot read (a few files in waste_sorting are genuinely unreadable), so a transient network or I/O
-error during streaming also drops rows. Delete `data/<task>/` and run `bash code/run_prep.sh <task>` again.
+`prep.py` skips rows it cannot read (a few files in waste_sorting are genuinely unreadable), network errors while streaming
+(HTTP 429 rate limits, server errors, timeouts) are retried up to five times and then stop the task, because they would silently drop rows; set
+`HF_TOKEN` or run fewer tasks in parallel and rerun. For a task prepared with an older copy of this script, delete
+`data/<task>/` and run `bash code/run_prep.sh <task>` again.
 
 ### How the splits were made (`code/split.py`, `code/resplit_local.py`, `code/smallnorb_groupsplit.py`)
 

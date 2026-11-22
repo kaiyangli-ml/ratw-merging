@@ -75,6 +75,20 @@ class Writer:
         self.close_part()
 
 
+
+NET_RETRIES = 5   # network errors are retried after 60, 120, ... s, then the task fails
+
+
+def network_error(e):
+    """True for errors from fetching a file (rate limit, server error, connection, timeout), which must not be recorded
+    as an unreadable image: such rows would silently go missing and the shipped split indices would no longer match."""
+    names = {c.__name__ for c in type(e).__mro__}
+    if names & {"HTTPError", "HfHubHTTPError", "ConnectionError", "Timeout", "ReadTimeout", "RequestException",
+                "TimeoutError", "ConnectionResetError", "IncompleteRead", "LocalEntryNotFoundError"}:
+        return True
+    m = str(e)
+    return any(k in m for k in ("429", "Too Many Requests", "rate limit", "502 ", "503 ", "504 ", "Connection reset"))
+
 def shrink(raw, keep):
     if keep:
         return raw
@@ -156,13 +170,26 @@ def hf_task(task, sp, d):
                     y = int(y)
                 if isinstance(y, str):
                     y = int(y) if y.strip().isdigit() else str_labels.setdefault(y, len(str_labels))
-            try:
-                raw = shrink(image_bytes(ex[col]), sp.get("keep"))
-            except (OSError, ValueError) as e:        # unreadable file in the repo (e.g. waste_sorting); FileNotFoundError is re-raised
-                if isinstance(e, FileNotFoundError):
-                    raise
-                meta.setdefault("skipped_unreadable", []).append(f"{hf_split}:{i}")
-                print(f"[prep] {task} {hf_split}:{i} skipped as unreadable: {type(e).__name__}: {e}", flush=True)
+            raw = None
+            for attempt in range(NET_RETRIES + 1):
+                try:
+                    raw = shrink(image_bytes(ex[col]), sp.get("keep"))
+                    break
+                except (OSError, ValueError) as e:    # unreadable file in the repo (e.g. waste_sorting); FileNotFoundError is re-raised
+                    if isinstance(e, FileNotFoundError):
+                        raise
+                    if network_error(e):                 # HTTP 429/5xx, connection or timeout: retry, never record as a bad image
+                        if attempt < NET_RETRIES:
+                            wait = 60 * (attempt + 1)
+                            print(f"[prep] {task} {hf_split}:{i} network error ({type(e).__name__}: {e}); retry in {wait}s", flush=True)
+                            time.sleep(wait)
+                            continue
+                        raise RuntimeError(f"{task} {hf_split}:{i}: network error while streaming ({type(e).__name__}: {e}). "
+                                           "Set HF_TOKEN or run fewer tasks in parallel, then rerun this task.") from e
+                    meta.setdefault("skipped_unreadable", []).append(f"{hf_split}:{i}")
+                    print(f"[prep] {task} {hf_split}:{i} skipped as unreadable: {type(e).__name__}: {e}", flush=True)
+                    break
+            if raw is None:
                 continue
             target = out_split
             if sp.get("self"):
