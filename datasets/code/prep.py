@@ -162,6 +162,7 @@ def hf_task(task, sp, d):
                 if isinstance(e, FileNotFoundError):
                     raise
                 meta.setdefault("skipped_unreadable", []).append(f"{hf_split}:{i}")
+                print(f"[prep] {task} {hf_split}:{i} skipped as unreadable: {type(e).__name__}: {e}", flush=True)
                 continue
             target = out_split
             if sp.get("self"):

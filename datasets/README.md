@@ -24,6 +24,8 @@ bash code/run_prep.sh mnist dtd                       # or only some tasks
   are resized to 256 and re-encoded as JPEG (quality 95).
 - The six DomainNet tasks are written in one pass when requested together.
 - `run_prep.sh` also re-splits the three tasks whose published splits cannot be used (`code/resplit_local.py`, see below).
+- It also fetches the published, group-held-out validation splits of pcam, dmlab, kitti_distance, eeg_seizure_spectrogram
+  and person_presence (`code/fetch_official_val.py`, `code/kitti_val.py`); without them `verify` fails for these five tasks.
 
 ## Splits: use the shipped indices and verify them
 
@@ -39,6 +41,9 @@ python code/splits_tool.py verify $(cat code/tasks_all100.txt)    # every split 
 the stored image bytes, or of the pixel array for MedMNIST, plus the label) and compares it with `fingerprint.json`.
 A single wrong or reordered image makes it fail. If it fails because the upstream data changed or a different Pillow
 version re-encoded images differently, re-download with the versions in `requirements.txt`.
+If a task fails with "rows not addressable" or a digest mismatch, check `data/<task>/meta.json` for `skipped_unreadable`:
+`prep.py` skips rows it cannot read (a few files in waste_sorting are genuinely unreadable), so a transient network or I/O
+error during streaming also drops rows. Delete `data/<task>/` and run `bash code/run_prep.sh <task>` again.
 
 ### How the splits were made (`code/split.py`, `code/resplit_local.py`, `code/smallnorb_groupsplit.py`)
 
